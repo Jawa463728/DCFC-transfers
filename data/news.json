@@ -1,12 +1,6 @@
 {
-  "updatedAt": "2026-11-28T17:41:23.263Z",
+  "updatedAt": "2026-11-28T22:57:36.397Z",
   "targets": [
-    {
-      "name": "Leicester City",
-      "mentions": 1,
-      "score": 69,
-      "context": "Fresh media link"
-    },
     {
       "name": "Turki Alalshikh",
       "mentions": 2,
@@ -33,6 +27,12 @@
     },
     {
       "name": "Jacob Widell Zetterstrom's",
+      "mentions": 1,
+      "score": 34,
+      "context": "Fresh media link"
+    },
+    {
+      "name": "Saudi Arabia's",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
@@ -148,6 +148,15 @@
       "type": "news"
     },
     {
+      "title": "ACADEMY: Banks makes Stafford loan switch",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
+      "source": "Derby County",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "SIGNING: David Ozoh Signs For Derby County On Permanent Deal",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT081TkR3V2dwaUFUV0pRdS13UzU0Y05SR1hrUl91WmlnVksxZG5NNy1WWU04b0c0X1M4ZjZpRmVla0hKRV92YWpsTHNodGRFS2VWbEFPWGVzRTdnbF9tNHk2b1M2V1hoUXk4MG1fVGIwUm51MHZINVBxOHQzczlfTHVZN1JWYUEzVWFCMnZoWC1aMzVaREZiNlI1OA?oc=5",
       "source": "DCFC",
@@ -155,33 +164,6 @@
       "summary": "SIGNING: David Ozoh Signs For Derby County On Permanent Deal &nbsp;&nbsp; DCFC",
       "image": "",
       "type": "done"
-    },
-    {
-      "title": "Derby County: David Ozoh rejoins as Eiran Cashin and Mohammed Fuseini sign on loan",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tRGdVWVhfbnItM1lVVjktMGRXdGJaTXl2TlNmX3U2NGJFQnFITXZWVk9DcjhHdG93LWRUUkdaV3lDSzRHZFE0ZnROZkNlX3gwMTVKYThIVlJXX0Q0ME5sZXdoMXdyMXI1enc?oc=5",
-      "source": "BBC",
-      "published": "2026-09-01T07:00:00.000Z",
-      "summary": "Derby County: David Ozoh rejoins as Eiran Cashin and Mohammed Fuseini sign on loan &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "SIGNING: Henrik Meister is a Ram",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XYlFER2JXTUppcnpSekRnWXVhc19yQlN3cWh2T3lFMHJ5akZjak5jbWhKN1FYOHltS1hFSVh2VHdReGFobWNXN3Y4NzhmTzRZYlo3OEZLNDBHdlFoWG1GLWFWNzFCeWhONFN5amdTRjZUZzVWT3c?oc=5",
-      "source": "Derby County",
-      "published": "2026-08-30T07:00:00.000Z",
-      "summary": "SIGNING: Henrik Meister is a Ram &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Sheffield United set to sign Leicester City utility man after Derby County transfer interest",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0lvU1o3OGRxaUpCUTF6MG0xc1dnaGNVX25QTUtiSDc1XzdfTU5pOTdlakZ5OXVOM3NHVURFM0xPXzVFWmtFbHlaSjNUMl9iRDY0Z3lGSUhVRER5SU9FMDBVaFJORURYNzhwYTlqS3V1czRFdHdyN2xUVjAyQWNmT2tXandwTFVPdU1R?oc=5",
-      "source": "Yahoo",
-      "published": "2026-08-30T07:00:00.000Z",
-      "summary": "Sheffield United set to sign Leicester City utility man after Derby County transfer interest &nbsp;&nbsp; Yahoo",
-      "image": "",
-      "type": "rumour"
     },
     {
       "title": "Russell Martin responds after Hamza Choudhury linked with Derby County transfer",
@@ -526,6 +508,24 @@
       "type": "rumour"
     },
     {
+      "title": "SIGNING: Sam Szmodics Makes Derby Loan Switch",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzB2X3NiTDhzb2tsa3dLN0F5ZkQ1Tk0yM0xEa1hoTDNiN3dvYktTa1IxcWZ2TXJ1VnJjeHNYU1hiQk9wT2RDQks0NVZtZ0k2UXFvRlJyeDZIRU4wMjh1MHN6SUF5RGliaUxSMnBRNkxmeXpXcm95elJmaXVQaDc1LVF0czRSbm92eWJN?oc=5",
+      "source": "Derby County",
+      "published": "2026-02-02T08:00:00.000Z",
+      "summary": "SIGNING: Sam Szmodics Makes Derby Loan Switch &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "TRANSFER NEWS: Introducing...Sam Szmodics",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNck5OWmFJWnE4cnhkQ2VfY2hVODJ1VW56cW9VSE5YY1lOMWw0X0p6azhTaFp5T2JUU2R4VHJWN3UtUWpCeHlzd0tKQjVoUzRWZk80Ylp0dDF3Skl2VUNRWmdpQk5HTzE1ZEtYZGlxaTBtbERNRUJBM2M3YlNRVFJHeFlR?oc=5",
+      "source": "Derby County",
+      "published": "2026-02-02T08:00:00.000Z",
+      "summary": "TRANSFER NEWS: Introducing...Sam Szmodics &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "BANEL MAKES DERBY COUNTY LOAN MOVE",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObkp6ZWZndmZVdFN2RmtvSU41TWhHUHBZeXg3MG5VV3NZdVdBTE84Y2pzUWY5UnM1TEhTM0VqZXFpMzlENnBQQWk5ek5MbFRnc3dHV2JCMjg3QWZmUnYxUXNWYmZCNl9FRGY0U0ExV01nUXVySmRuX0hIdHZUUE1lenc2SnRkeEVNOUEwUQ?oc=5",
       "source": "Burnley FC",
@@ -562,20 +562,20 @@
       "type": "rumour"
     },
     {
-      "title": "Derby County tipped to rekindle January interest as transfer target endures 'difficult' loan",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2tadkxGbnNUa0V4b2RLRENCRkJPRDdMRlgwdnlfdGE4aEcxY21xV1FuazNiQnhyN3hjdXJIZUdMaFNyRHBmb2pxYWQwbERsbkNfZmZ5Vm01b1BPVWdzX1JXUDBGek56ZVp2bExyakFVRFZZVUsxNUQ5NTNuV1VvZEZNUUIyR3B0SXI2cHFlZUw4MjdHV216SjVMUjVWMTJUcC1la0NHWGU5Q1nSAbABQVVfeXFMUHgwdU5hbkJIdktucUlaU3Q3bmN2cnZKUXhMT25SZHJmc2g2bUFNWU9QTlpWMzNEUmlOWG44dFhzSDVISjI3MEtRVWhUeFBMbEtXVmhNLXlxLVFyRGoyaGo5a3UtaVBUNFczTHdFdVVmTXlQU1VzZ1pOUkprQy05eG11dzMwV0tWX09VaTZzMktwX3NUelVkS1hHa0djelZWMkNnSDFYWFZncHg2VklOcXM?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2025-11-28T08:00:00.000Z",
-      "summary": "Derby County tipped to rekindle January interest as transfer target endures 'difficult' loan &nbsp;&nbsp; Derbyshire Live",
+      "title": "TRANSFER NEWS: Rooney Returns From Barnsley Loan",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHpjV1FDcG5OQ2xGVlI4dVczaHN2cTlUTndXbU5XWTd5UXFXRGlwcmNxTWZWajU5clBZTEF5bTdEcFM1SnJkSXc3Y2lfaTZ4YVZoS1BCUkhocWtuR3ZXbHFmeldvc2JnOERwc29tZ21KWE5QME81YnI2Q2JWUTdQMkRlbXcySGU1S2VJ?oc=5",
+      "source": "Derby County",
+      "published": "2026-01-01T08:00:00.000Z",
+      "summary": "TRANSFER NEWS: Rooney Returns From Barnsley Loan &nbsp;&nbsp; Derby County",
       "image": "",
-      "type": "rumour"
+      "type": "news"
     },
     {
-      "title": "Harrison Armstrong hints at Derby County transfer interest as he addresses Preston move",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXZrZDZkWEx6S0VrQkgySzJsaVgtdENYaUN3N0JoYl9KVmxPVGx2cmVNMlBDRlZ0dlBPVHFOUzhJV1Y1Qzg2RU1seUt6UDVKbzQ2dkloNnN6RW96ZW02M3draDd3SUUxNGEyeHgyMVZKNDdoWFkwY01IbDVBRnRHdzg2T1B5aGxNanBVMDNEbUxYTTBFeVYtYWhyVUp1cmszYXBwVWR3bE1HdmN3ZXlBNFN3?oc=5",
+      "title": "Derby County linked with seven-figure transfer in race to sign international",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlVHSWJNNXRwbnlJZDc2Mk95eFlKM1Y3RFVZTlhIY3hiMGJnQnkyM0VaQ0tLOVR6WlpYSnpUVVl4cWNVRDdkQ25SZTJFTFBWYWw0a3l4Nnd0WGRaUWxjTzdhWlJEY3lpZ3B5cHYtd2s3V0RtM1Y5Y3NncjdidVJMZHpmNGdKY0VWRVlMdHdpZFAwWURRNWszeVQ3cC1HaXpuZlJZVUlVdFJTZ9IBrwFBVV95cUxOTjZKV0JmSlZCWDJBVmdUWjVhQUpqSUdwVjBHZlMzT0g3dGhac0xBalVuRGhYTWYwTzFrTlh3WlUxTHo5RGNCczFIMUNZbU9IS25NRUVUdm9vakF2eXQ5SFBMV3l0U3pKRkZHWDNvbDdDd1g3bEpDV1YxelZwT2tKU0doNm1DaHdESW80ZHMtNWpQdXhubWlEVXB1VmY2bm1KSk5uX0xkd3NwUmJYVTYw?oc=5",
       "source": "Derbyshire Live",
-      "published": "2025-09-12T07:00:00.000Z",
-      "summary": "Harrison Armstrong hints at Derby County transfer interest as he addresses Preston move &nbsp;&nbsp; Derbyshire Live",
+      "published": "2025-12-31T08:00:00.000Z",
+      "summary": "Derby County linked with seven-figure transfer in race to sign international &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
     }
