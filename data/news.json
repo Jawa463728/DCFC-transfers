@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:06:38.243Z",
+  "updatedAt": "2026-12-05T17:56:03.983Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
@@ -14,6 +14,12 @@
       "context": "More than one recent link"
     },
     {
+      "name": "Turki Alalshikh's",
+      "mentions": 1,
+      "score": 43,
+      "context": "Fresh media link"
+    },
+    {
       "name": "Turki Alalshikh Revives",
       "mentions": 1,
       "score": 43,
@@ -26,13 +32,7 @@
       "context": "Fresh media link"
     },
     {
-      "name": "Leicester City",
-      "mentions": 1,
-      "score": 34,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Henrik Meister",
+      "name": "Alalshikh Revives Interest",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
@@ -40,11 +40,56 @@
   ],
   "stories": [
     {
+      "title": "John Eustace issues David Ozoh injury update as Derby County face anxious wait over midfielder",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUdQRXNyNGhnWDhhRlBFcVdXcUNNdnBUZmhmZ3VZYm1lb3hGaWFPVFBnbExfWFRzSXlSeVMzQzFnS1RtX0lrR1VwQ0ZFRmpDeEwwOXBMM0dsejhEOXhRZThHU2FiNWMtSDdYQlZHYUZHUUNXazFiRWFwcS1JTm5pZjdfM1Z6ZnJtS3pkdy1LS01SRHlQUEs2NDdickRlUjhyX05J?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-05T15:39:00.000Z",
+      "summary": "John Eustace issues David Ozoh injury update as Derby County face anxious wait over midfielder &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Derby County could be handed new transfer mission after Middlesbrough worry",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXdIYjV4el9Jb3FIZDh0TlI0RkV5WUQwRG9xSUpoTjV0b2xmTlo5YTNJVjU4RWkxQmZPT1IwRlk0ZGZxTDRtSzU5c29ITWpFZnVKTTZtU3h0LWg1MHVLemI0LVEta2pyXzFiZDlNbWItUDBiSEM1VVpDaDdhbVJwT0ZPczRqeGlibVY2eDNnMDhmSEU4MUo2VUtNM1BsYUZaVkHSAacBQVVfeXFMUERMb1h6OXdmY2daVmpJMzB1STY0S3dlX3RiWlFQa3pMYWVNRHYxa0JlbDEwVV9lWkYtV0NTM2psMkV3UWFrU29zSG5faExCbU53LWFCRUNma18yZld2Z1JTREhKS1dtMmhjYVNFZkt2MGI4ZW40NGlpaXVaalMtdHNvamc5MU5CTW1ST29vZnJneEhTdzNWblRkZW9nVGdXUUNIOWZ3YjQ?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-05T14:50:00.000Z",
+      "summary": "Derby County could be handed new transfer mission after Middlesbrough worry &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVJOc1ZwS1VWeHBIMTBma1M4enZGc0dlemZmQ3FfQ043QnJqOXpfS2xuUnNDekdfQ29QQlRNRUs1d3EzMlhqcjFEY2JjSmd2MU9sendaVHlaY3hIQ2ZUSkpxQlNGYWhHRmZ4c3luVmhXTzgzdFdmeDBSLVBKT2ROT1piU3J4Sk5COGR0dHN2VXJXaFJuVVZKUXBJSURLRHFqR0x0VlR2QmZmNXdPNUE?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-05T12:23:00.000Z",
+      "summary": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Five contenders to be the next Derby County manager",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDRHLXJLaDZPZ0szVnFybGVvWnNRS3AxRFEyV0dsb3lOalhKZ05xcDFrRG0xUGQ0VW1yNGJtYXB4Tkh3djhGOXZ3ZnpxTWJPQVFMcW9HdmYzRkhScVBQTjRfU2VBVU9pMTVNc1JWS2NGbXhCRG1iUnhMa1QxVVJLclQtOUdlUzBqZUhFdVp2V1Z6VEFna3FNbHdleUxpRzJDMFBBUmtDdk45b0M0Q0E?oc=5",
+      "source": "news.bet365.com",
+      "published": "2026-12-05T11:07:33.000Z",
+      "summary": "Five contenders to be the next Derby County manager &nbsp;&nbsp; news.bet365.com",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "Turki Alalshikh Revives Derby County Takeover Bid",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MmpEZloyU1JYMG5IZzZEa3VSQ0I4RnJzSFZWOWNsVE11WXI4TG1nbjBabnJFbENsWlVBcmdSbi1WWW1oZFlsY0lYaE5LLVFCam5CZExsT2NoaXZxNlZYY1BLTQ?oc=5",
       "source": "cwibc.co.id",
       "published": "2026-12-04T23:13:00.000Z",
       "summary": "Turki Alalshikh Revives Derby County Takeover Bid &nbsp;&nbsp; cwibc.co.id",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Alalshikh Revives Interest in Derby County Takeover",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpS25QaXRlS0JZdXFuSTdiNUVhdnN0OC1WZlVJRmlReE16d0JKT19WODYwOFgzLWxMMVpDbnV1OEpCb2pOREJOTXVVUmNJTG95LXhWTU9vSU00a2FmLVFWeHJES1E4bDFPakRwSzZR?oc=5",
+      "source": "Demokratis.co.id",
+      "published": "2026-12-04T23:12:00.000Z",
+      "summary": "Alalshikh Revives Interest in Derby County Takeover &nbsp;&nbsp; Demokratis.co.id",
       "image": "",
       "type": "rumour"
     },
@@ -72,6 +117,15 @@
       "source": "FotMob",
       "published": "2026-12-04T10:21:31.000Z",
       "summary": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 &nbsp;&nbsp; FotMob",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Eustace: Derby County need one or two January signings and must move players out",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaYjA2S0dXTTdhajdrUFgwSUhDQmpRVWY5Wng1ZkYwbTdXMkNaeDFGZzB1bHNnU2FrZU9ZZFhvaHd3VzJRcGdiYXBCWU44YUE?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-04T04:19:00.000Z",
+      "summary": "Eustace: Derby County need one or two January signings and must move players out &nbsp;&nbsp; 懂球帝",
       "image": "",
       "type": "rumour"
     },
@@ -110,6 +164,15 @@
       "summary": "Former Derby County boss Gary Rowett linked with Championship return &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
+    },
+    {
+      "title": "Derby County man’s future assessed as financial issues at loan club could end option to buy hopes",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNem5qY2UtM1JXeWxpNERfNTB3dENKRDIwZkZOX0lXdE1zdFplemdRMjB6Y2xKRDRlZjRmS3F4NWtSWlFoV1ZqVDBvMUtGNnNLeXRyZWN4SGJUZ3M0SW1LRDQzSEZtMWVvdmlFYmo4OGVyYnRMNnNOSGwtZ3Y3cncxWXJYSmtrZ28?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-01T12:18:17.000Z",
+      "summary": "Derby County man’s future assessed as financial issues at loan club could end option to buy hopes &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "news"
     },
     {
       "title": "Leeds United's Jayden Lienou wanted on loan by Portsmouth and Derby County",
@@ -515,69 +578,6 @@
       "summary": "Derby County transfer state of play amid triple pursuit and John Eustace speaks on duo &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
-    },
-    {
-      "title": "West Brom stance on Derby County target as absence explained amid transfer claim",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS1FuWVlIcGxjVWZfM0dSWmxaZnJjV2N5Zy1TUlJva3lZMDNOcVVpVWVQa1M3TFpsM2JVbllabEM4cEw3NkUwR2I1ZDdaRnI1Y2ttVWJpOE1KOTZqUnNHbzFkamJpbEtnQnRhb1B1TXlUaF9ub1dobVRiRmptUUVRT3JUeHhYTkJDUG1fYXJCQlM4eU9zZFREX0VHc1pnajY0dHI5M0R6bERqalBE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-24T07:00:00.000Z",
-      "summary": "West Brom stance on Derby County target as absence explained amid transfer claim &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Derby County transfer latest - all you need to know",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHlucGxQcHd1UWtTODRoQkEtS0RfN2JKSjR6UjJ5N0hxU3JpQTNPX0hVNWRsSFJTMnF6OGtVQV9FQVVsWTFjRHZPUDEyRTNsdkwxdllIZEs4aUhVNzFnR0Jxd1l1a3pCSVJlVzZuZXlLWHl6aGdGd3Bic2o2VDdNOXV2c1pBX0xfVnhGTmhfVF9na2t4Y0Yzcmt5RXVTdC1WR2k3TUdR?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-24T07:00:00.000Z",
-      "summary": "Derby County transfer latest - all you need to know &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Sam Szmodics latest as John Eustace expresses Derby County transfer hope",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXAyZ1lEYnJKQnJ3aHF1UjVRemJJeWhnendOREJNck9qaFl1SDRlY0FuZmpOaVFYOFVWS0c5OUhXSHRQRzhxWThIU3lmSDZTTW1YSWNlMXRZM1F6QVpIYVRuNjZSbWZsZ2oycFBIX25nWlVCT0xmb0czeU9nYWlPWWNSZG9PZENOM050cnNPQkhMTllNM3JNSmdnVHRCWU1zcVZKdDJn?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-23T07:00:00.000Z",
-      "summary": "Sam Szmodics latest as John Eustace expresses Derby County transfer hope &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Derby County explore deal for West Brom winger - Sports & Betting News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkhWNXo3a0I4N2xFSHJQVEpKOHo1TUZmSV8tSXNDRWVYaWV3Yy1YRzc2ZXRMc2J1TTdLYmZ3Tl9ZOUhWbDNrOE5CV0FrZ3NVajVXVnp6MUZ3ZGxpMThCZmN5a24wT2trb2lmSTZRV2ZTTWRVWE5SdjVPMEl1a1lLendqVzc3X1JRYXlkdUpGWTVyeXljUC03VnE0bUJVWnlYVXY5Mkpfdw?oc=5",
-      "source": "Sports & Betting News - bet365",
-      "published": "2026-08-23T07:00:00.000Z",
-      "summary": "Derby County explore deal for West Brom winger &nbsp;&nbsp; Sports & Betting News - bet365",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "John Eustace issues challenge to new Derby County signing Ryan Hedges amid 'numbers' point",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDhvLTlMZENtLW1WR0puNTJ3MGM0bjZiMmluVFVHSVYtencyWUtQd1hpWGtueldjbFBheFNyRGxRRmtpV25rNXItdmtkRDY0UHc2SWtvLU5QQjEwTVo5emxTVWFONjV6ZkxwWjV2MnFKT21BNWhtNWphNE9LYzg0cHNDcVZyUDhUcmxmZmhqSlM0OFJnLTRDVWhOYUg3Z2pMQW9sUXBOUQ?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-22T07:00:00.000Z",
-      "summary": "John Eustace issues challenge to new Derby County signing Ryan Hedges amid 'numbers' point &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Derby County 2-2 Cardiff City: Rams fight back twice to earn draw in thriller with Bluebirds",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51NkRUZlRucTdBMDdWUktPaERlZXgzVU9JOEVQYXpWNmo5Q1Z6cGFzalJPcTFwRjhpTklVTzB1OGVwZnF4SUR5UXdKQTlHbDlnWjdVQVpSNDdEbm1PdWdmWVlTbkY2UQ?oc=5",
-      "source": "BBC",
-      "published": "2026-08-22T07:00:00.000Z",
-      "summary": "Derby County 2-2 Cardiff City: Rams fight back twice to earn draw in thriller with Bluebirds &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Derby County 'exploring every avenue' as transfer search continues",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEI1QjNpNWg1eFoxQXVlUmRLUDhuUlM3RXI2dG9ndXp4MDJRUEFMeWZGakFZVWlucndwNi1wd0EwTVFrZ2pzUXpzUG01Sy1YR1RJUTFEcjlBc29tNEgtX1A3Ukl3S3h3YUxmYmxlUWRuLVR5Q1dORDNudFNLaGpqallJbGdTYjBsWHNZdTljZllWNDAxclBPQVpVT3B3cG5jTXlCRnBJOFU3dw?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-21T07:00:00.000Z",
-      "summary": "Derby County 'exploring every avenue' as transfer search continues &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
     }
   ]
 }
