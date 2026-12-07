@@ -1,17 +1,11 @@
 {
-  "updatedAt": "2026-12-06T22:52:23.283Z",
+  "updatedAt": "2026-12-07T03:58:49.400Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 3,
-      "score": 91,
+      "mentions": 4,
+      "score": 92,
       "context": "Multiple recent reports"
-    },
-    {
-      "name": "Hamza Choudhury",
-      "mentions": 2,
-      "score": 51,
-      "context": "More than one recent link"
     },
     {
       "name": "Turki Alalshikh's",
@@ -33,6 +27,12 @@
     },
     {
       "name": "Alalshikh Revives Interest",
+      "mentions": 1,
+      "score": 34,
+      "context": "Fresh media link"
+    },
+    {
+      "name": "Leicester City",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
@@ -108,6 +108,15 @@
       "source": "Demokratis.co.id",
       "published": "2026-12-04T23:12:00.000Z",
       "summary": "Alalshikh Revives Interest in Derby County Takeover &nbsp;&nbsp; Demokratis.co.id",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Turki Alalshikh 'reignites Derby County takeover talks' as timeline given",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1BxRXV0VS1fWGFGRDJIN2F3OHVOMV9Pd3RPRXIzNG5jM19GOERLNERqZDl4ZXZuaHozSmJxd281UmF6WS1FUEp3NTVidHRGTDZfdVRxUldIZnRXQ2Fpb0NCbzc0aFRfR0Zaek1heGJ6MEZ5THFIb3QwckpFNnplOXBGcGR3Mm1pV2ZFWkluZmlKWEsxNl9IMmRJWll1ZFB1NHpJNENydkQ1cXl2bWfSAbMBQVVfeXFMUFJDX29TYnpsQ0Q2V3RUYXFaY0E0bEpWblFpZDB3QkN6SEgyOGVacEVHUC1lMkNDeHlMSVJkS3FVbHJxSzJBSlFMeGFkYWR0LTdIV0FnMzNLZGNyWkFaUy1fY2o3bGRITk16UEhEZ3R6TWI0WTZ4VGhNZExudmZxb1JQV0dEblBWWHJIdnVwSW1Zbnd0Unhybk9WTl9FV0IxdnJQZGVvV1FwTDUzMFlvWWFVbmc?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-04T22:08:00.000Z",
+      "summary": "Turki Alalshikh 'reignites Derby County takeover talks' as timeline given &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
     },
@@ -216,6 +225,15 @@
       "source": "Derbyshire Live",
       "published": "2026-11-21T08:00:00.000Z",
       "summary": "Patrick Agyemang faces Derby County SOS as major January transfer question looms &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "What left John Eustace 'really pleased' from Derby County's defeat to Southampton",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVNQMUlCakZZV1JEWm9GdE4wb003b2JlWHFwb1NXWHNySmsxRW5SbnByOWhjXzlQUU5KSlpUZTBTMWxIaXVSWlJWcmZTMlJLZ2diUnF3ZXBmZl8zNDJoa0lZUHZpS3Ixd1dFUjlqV2VjMkFZQWhFaGdHaTVKMUFPUjBXX2FwUTBxMTBfNWZQamNBM010dXN0SS1hSFlIUm1xeUFJYjFEZnNzRmhs0gGyAUFVX3lxTE1iVzVTbG1ETTJLYUZkNFBRZGZZcVlieHdiNGVpUnBvV2J4Uk0yOVgzTnh6RVNfMVF0Q1NaZmFrU2pBRmV2MU02bm5YRm5tcWRhS05IOUkxUnBvUHNvNTVJNjFLc1Q3OUpxMUNxQW1jYlB1ZXR0cVVzVmFQSGQ1c0gxYkphNUh6WVF1T2djdXJjdm13LUVDbndTdThQUko4TzNYVE14WlJRWXpaMkQtc1JPR3c?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-11-21T08:00:00.000Z",
+      "summary": "What left John Eustace 'really pleased' from Derby County's defeat to Southampton &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -455,7 +473,7 @@
     },
     {
       "title": "Derby County: David Ozoh rejoins as Eiran Cashin and Mohammed Fuseini sign on loan",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tRGdVWVhfbnItM1lVVjktMGRXdGJaTXl2TlNmX3U2NGJFQnFITXZWVk9DcjhHdG93LWRUUkdaV3lDSzRHZFE0ZnROZkNlX3gwMTVKYThIVlJXX0Q0ME5sZXdoMXdyMXI1enc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UcnRVY3JhaFhrTmNwTVFLSnMzaGNKQTJtbHlUWE1kN1Zuejhia2hHblFjcXl3VVYzcWtQMjRxd0VYbWtlVXp1NFlXUFd2bFhmOWxRQy1tVEVDTXk0UVJzVnBYMFcxUHM?oc=5",
       "source": "BBC",
       "published": "2026-09-01T07:00:00.000Z",
       "summary": "Derby County: David Ozoh rejoins as Eiran Cashin and Mohammed Fuseini sign on loan &nbsp;&nbsp; BBC",
@@ -553,15 +571,6 @@
       "type": "rumour"
     },
     {
-      "title": "Ben Brereton Diaz transfer latest as Southampton boss delivers update on Derby County target",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHF3NVhhVWlFRTBjdk1xOFdtNE9rZG45VnlHeklFblZNaTdWZWV5NXlBSTE5OV9TSjNEckI2SzVUeVkxSlR5dURxUEpuTHNWdXJHaVBKY21ndEJ3ZURrSzdsQ0lrVVZ1SHZsUDV2VmJsd0NSWUs1M1lNVTU3ZmhrSHBWZUduTVNmMzZZYnhtZFNwM0tISHNidlJHLXNlZ004RUJEY1NZRlA5NFE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-26T07:00:00.000Z",
-      "summary": "Ben Brereton Diaz transfer latest as Southampton boss delivers update on Derby County target &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "Sheffield United and Derby County 'vying' for signature of Southampton's Ben Brereton Diaz",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeU9FQkdmMUNqTldSaEJaZE5TZ1NvNWw3amJjLTBmZ19BU0RWMUkyVmRHZnZya2IyQXJQMUxfMHZZTHpFdXVFY29YM0FmSlJndFhBT0UxN0Z5b19ZOUlNcnNQWkR0ZEp3c18tMUYxWG11TDZpSEdwa3pKMEhpYTBPUkF5aXZrbVpkWEVMUkxUck92cUczNV9Qa2lMR2RvUEthZGlpTU1LUGotb0dVNUgtc1lFWW0?oc=5",
       "source": "Yorkshire Post",
@@ -569,15 +578,6 @@
       "summary": "Sheffield United and Derby County 'vying' for signature of Southampton's Ben Brereton Diaz &nbsp;&nbsp; Yorkshire Post",
       "image": "",
       "type": "news"
-    },
-    {
-      "title": "Derby County target Hamza Choudhury transfer as Rams step up signing search | Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTZlcjkyWVA0Mk9GNEY2T0pydUlFUnpSZEV1enFndndTRURiSmo0MXRjb3JiU0tZNFluUlZWOWY3aTU5bTBBc19WSnRCRHA5MlNqS1BYbldHSG9ydmkwRTA2SVNYWkNYSUdtSG8xV3F5bEhIYVZ0Ykh6ZHljRkVzbmFsSllrdV95Q1oyajZZb25CSzNQME41RTlyV3FKZkRCQ1NwQjl2enZZZFU3dVE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-25T07:00:00.000Z",
-      "summary": "Derby County target Hamza Choudhury transfer as Rams step up signing search | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
     }
   ]
 }
