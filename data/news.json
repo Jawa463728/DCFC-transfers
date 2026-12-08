@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T04:16:13.440Z",
+  "updatedAt": "2026-12-08T15:41:44.985Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 3,
-      "score": 91,
+      "mentions": 4,
+      "score": 92,
       "context": "Multiple recent reports"
     },
     {
-      "name": "Hamza Choudhury",
+      "name": "Leicester City",
       "mentions": 2,
-      "score": 51,
+      "score": 92,
       "context": "More than one recent link"
     },
     {
@@ -20,25 +20,70 @@
       "context": "Fresh media link"
     },
     {
-      "name": "Turki Alalshikh Revives",
-      "mentions": 1,
-      "score": 43,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Takeover Bid",
-      "mentions": 1,
-      "score": 43,
-      "context": "Fresh media link"
-    },
-    {
       "name": "Alalshikh Revives Interest",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
+    },
+    {
+      "name": "Gary Rowett",
+      "mentions": 1,
+      "score": 27,
+      "context": "Fresh media link"
+    },
+    {
+      "name": "Betting News",
+      "mentions": 1,
+      "score": 27,
+      "context": "Fresh media link"
     }
   ],
   "stories": [
+    {
+      "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
+      "source": "Insider Media Ltd",
+      "published": "2026-12-08T15:11:34.000Z",
+      "summary": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "EVENTS: December Signing Session Sold Out",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-08T10:54:16.000Z",
+      "summary": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Turki Alalshikh back in Derby County takeover talks with January 1 deadline set",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yNXRTQmZDVElFRzVNd1d4RGdnSGdaLS1xZm9FR1N5TEtFX2NpMmpfMHVFX0lvZEU5YVJEOXM0cVVvc0YyOGxobmpmMm00Wlk?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-08T03:48:00.000Z",
+      "summary": "Turki Alalshikh back in Derby County takeover talks with January 1 deadline set &nbsp;&nbsp; 懂球帝",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Tributes paid to adored PE teacher and lifelong Derby County fan",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdXZYQ1R2bXhmdzJzTzc4Z3QxLWtBeHdMWXNLVVFyOWJxcXRSd1BmYWc2UjlGb2hwQXFLNkJwUXpnNDRRVm5IX3ZpSnpEWm01MlRqZTFFY0cwSmdnMUdzTUpyM1FZY3lEM1V4T0xob0lSb0ZHZ1BlUzJYVlNVT1Q1WGJ3RXJTM1N1V2o2YVBzdmMwZlHSAZgBQVVfeXFMTWpFSDVOTjU4eGw4VHlBb09KM3V0b01Gd2tOV0JHQTdYTV9xVEJ6eEs0bGtEdllaU1pnLTNEeHJhZHdUZ0FKOExyTjB4OTVMbnR0SUtxcGdjM0pSLXhtbE1XVkpOdU9uRWRCMUpJTW1tSzBmY3NhY0loWWhqcENhWExvY3d3NndQVEpHWkVPcGVHLVBidXk0aV8?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-07T16:37:00.000Z",
+      "summary": "Tributes paid to adored PE teacher and lifelong Derby County fan &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2dYVGZlcklMejdmZE5NM3l3WnlZRW9yNDBrZVMtMHRTWDFRdlB5SG9zNTBwSmFCbVd4clM1c0Jqbnp6RVd0X1hKamNlNTJMLW1HaGsybTFZR2d4Z3JvdXlEa1dhR1FvMEpHOThSYWdfR0tHbDNpSWVRYzc5cmFsNmhpVG1aSlI3MjNsNUw2bVBUMVVHSTdlWUJKdERtY3pMWjhmMWJHakFlR1VrR09HY1BCQQ?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-07T16:07:22.000Z",
+      "summary": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
     {
       "title": "David Ozoh responds to Derby County injury blow as midfielder makes promise",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0k0UWRLcjBNVm0ySlBZLUVfNzVWdEkySEhMLWExRF9icEdMRGJzY3BHWWxNSlk1YkJqMTY0QmhyNDRMbmFBYjRTVzVqYllZdzFicEdieXpNU25IcXN2NVA5NkxFQ3hkdm5EamFxeDMtTWRta3lvSURFVXNRWXUyb0NkQTdNS3VOUFJOa1h6NHpWMTR0dXEwMGRmTVdkUDhXdG1LTl930gGrAUFVX3lxTE1za0twNTZvekk0RkJUVHI2S2ltMEVKc1VEZllaaThBd0paR0VXVGNqZlM5dGlkNXV3UzlEbmoyZV9ZdGptMWNfczNYREVkenItSjFOMWhMcnVkYzZLWGxBaFh4NHlPeHFjWXY4RVRDZ2RsMVg1c0RxNk5SM3BnaUFGMTdqMV9uQlBFSlFWNFZrcjZMb2J0S2lpWGdPRVJ5RnZ2SXNmMk1RVkxHRQ?oc=5",
@@ -99,15 +144,6 @@
       "source": "KarloBag.eu",
       "published": "2026-12-05T02:32:49.000Z",
       "summary": "Alalshikh and Derby County: takeover interest returns &nbsp;&nbsp; KarloBag.eu",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Turki Alalshikh Revives Derby County Takeover Bid",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MmpEZloyU1JYMG5IZzZEa3VSQ0I4RnJzSFZWOWNsVE11WXI4TG1nbjBabnJFbENsWlVBcmdSbi1WWW1oZFlsY0lYaE5LLVFCam5CZExsT2NoaXZxNlZYY1BLTQ?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-12-04T23:13:00.000Z",
-      "summary": "Turki Alalshikh Revives Derby County Takeover Bid &nbsp;&nbsp; cwibc.co.id",
       "image": "",
       "type": "rumour"
     },
@@ -247,6 +283,15 @@
       "type": "news"
     },
     {
+      "title": "Derby County dodged bullet by not signing West Brom man in the summer window: Opinion",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZDJhazJNcG1JYnBEZzhmc2dRejA1b2xmeHBzUC1rZVFtLU9Xc1dBYXhEWVd5MkRzZVo2ZURoUy14empZbGdOdmxfOXRQU3Q0T0dBRWZycExGbFFPM2tVLUhURVlpcllUc0tDLUtMWVFsb0Qza2tSblFsOUdkanJQRm0xUkM?oc=5",
+      "source": "Yahoo",
+      "published": "2026-10-21T07:00:00.000Z",
+      "summary": "Derby County dodged bullet by not signing West Brom man in the summer window: Opinion &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "NEW SIGNING INTERVIEW: Jack Robinson",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PN2tYUnhfSmpObUo2YnhXS1h2U3YxUVh3VndYYjhScy1hQUxsbHJxZjcwTUhaMVhKdnJHekdpTk5Kc1dQdlAxN19mVThIQ202UTBHdkNLSG1udUR2U0QtRWNUcWQ4dWVZOUhwZUJ5VWxaRlUwdjlrV1JXVQ?oc=5",
       "source": "Derby County",
@@ -346,15 +391,6 @@
       "type": "news"
     },
     {
-      "title": "Eiran Cashin: Defender says Derby County still 'feels like home' after loan return",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00NzB5WFBoVDBUV19fbXBSVFU4dEdvb3pkeVlrQWROVThoQm4wNTJRelJEcXZVYkk4Vi1STW4zalptTnpyaTJnN2o3bXRmZzBSRmVFUFZQdjhrSEdFS1pnbzA4R1RtTUdB?oc=5",
-      "source": "BBC",
-      "published": "2026-09-18T07:00:00.000Z",
-      "summary": "Eiran Cashin: Defender says Derby County still 'feels like home' after loan return &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "Derby County’s future is increasingly blurry",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUUE5WG5sbDFHTVZIMWdvUlF0WFYzdldTLUY1aERfZm13ZE5nTHFvOU91NThvblJYMTBnYnNId01wMWlCNEpoVnhlYm9zU2pNVEtYeDF6UUxkYWxIR19FZ2ZQbm1zUzQ2LVRKZmdaMzgzUjlzVk5OUg?oc=5",
       "source": "The i Paper",
@@ -400,15 +436,6 @@
       "type": "news"
     },
     {
-      "title": "TRANSFER NEWS: Eames heads to Scotland on season-long loan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeU5fWTBrS2pqbVh2SzR3SlVXNHpnSmU2cUFhem1KcmIwdGtHUi1FdzdIbEtGOG8xX3laaUhxSmE5NDdxTzU1ODR5MUlwWDJuVUhHRGtSSHpTenNRVnRLek1FYzlaMDdrU2xpNDJqYkJjdjVYN0RhemllM1haNFVWeUxndFpOLXFiT21IUWpUVEpoVU13anpiaQ?oc=5",
-      "source": "Derby County",
-      "published": "2026-09-03T07:00:00.000Z",
-      "summary": "TRANSFER NEWS: Eames heads to Scotland on season-long loan &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "Derby County signing's agent addresses deadline day transfer after Birmingham City drama | Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTVlic2J5RVpkOWdZemU4MURRLVBLcEZnSHR0dl8yM3N3NUxnMzVsdDFlLTh5WDNEamhFU1ZhN082MGduSC1lb001OFZLdEZ2NlRPM2V1Y2dMVzI3SjBaSDhxOGhOZEptMWdodktRdlJXQWxoYllFcUIzVjhtckwyRXBESDJ3MGZ5dFlpNmdvdXhQckR1bVVUdVY1Q1NLVWtLUXcwTmRsd3N1SDVmXzBF?oc=5",
       "source": "Derbyshire Live",
@@ -420,9 +447,9 @@
     {
       "title": "SIGNING: David Ozoh Signs For Derby County On Permanent Deal",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT081TkR3V2dwaUFUV0pRdS13UzU0Y05SR1hrUl91WmlnVksxZG5NNy1WWU04b0c0X1M4ZjZpRmVla0hKRV92YWpsTHNodGRFS2VWbEFPWGVzRTdnbF9tNHk2b1M2V1hoUXk4MG1fVGIwUm51MHZINVBxOHQzczlfTHVZN1JWYUEzVWFCMnZoWC1aMzVaREZiNlI1OA?oc=5",
-      "source": "DCFC",
+      "source": "Derby County",
       "published": "2026-09-02T07:00:00.000Z",
-      "summary": "SIGNING: David Ozoh Signs For Derby County On Permanent Deal &nbsp;&nbsp; DCFC",
+      "summary": "SIGNING: David Ozoh Signs For Derby County On Permanent Deal &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "done"
     },
@@ -499,11 +526,20 @@
       "type": "news"
     },
     {
-      "title": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOC1kTWt5V0MyRU5pUkpKSWplc2lzNFlLY2Y4TUprUEl3ZU1tYjl5NWRqbjJ4a1Bvc2FVOW51ZnFUcGVCcDBOSXN0Ml9lMkU0QUVKendTSTJCOUlab1hQaC1UT25JOVJrN1MzMVhKTmFBT1VGbG5pLXlCYkVkVlR2clBrc0ZTTHpwMXdFazc5WGNWYV9rOHdYTTlUN3lOLXlZMDNHdEJEcw?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-29T14:26:06.000Z",
-      "summary": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
+      "title": "NEW SIGNING INTERVIEW: Henrik Meister",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Fei1zdWN3OW5UU25TVHBmM1dQbzBNNmNETFFfaEtJb2Y2UG02RVdWTXlQUHgxa18xZjhfT0dXQzREaGUyT3MydkoyOS1QVGFwQmpad2FjQ3FRazRwRlBjaWRPSjViQkhrRVh4dWV6eXk2THdJMnNNM3pjLTI?oc=5",
+      "source": "Derby County",
+      "published": "2026-08-30T07:00:00.000Z",
+      "summary": "NEW SIGNING INTERVIEW: Henrik Meister &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Sheffield United set to sign Leicester City utility man after Derby County transfer interest",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0lvU1o3OGRxaUpCUTF6MG0xc1dnaGNVX25QTUtiSDc1XzdfTU5pOTdlakZ5OXVOM3NHVURFM0xPXzVFWmtFbHlaSjNUMl9iRDY0Z3lGSUhVRER5SU9FMDBVaFJORURYNzhwYTlqS3V1czRFdHdyN2xUVjAyQWNmT2tXandwTFVPdU1R?oc=5",
+      "source": "Yahoo",
+      "published": "2026-08-30T07:00:00.000Z",
+      "summary": "Sheffield United set to sign Leicester City utility man after Derby County transfer interest &nbsp;&nbsp; Yahoo",
       "image": "",
       "type": "rumour"
     },
@@ -540,42 +576,6 @@
       "source": "Derbyshire Live",
       "published": "2026-08-26T07:00:00.000Z",
       "summary": "Russell Martin responds after Hamza Choudhury linked with Derby County transfer &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Sheffield United and Derby County 'vying' for signature of Southampton's Ben Brereton Diaz",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeU9FQkdmMUNqTldSaEJaZE5TZ1NvNWw3amJjLTBmZ19BU0RWMUkyVmRHZnZya2IyQXJQMUxfMHZZTHpFdXVFY29YM0FmSlJndFhBT0UxN0Z5b19ZOUlNcnNQWkR0ZEp3c18tMUYxWG11TDZpSEdwa3pKMEhpYTBPUkF5aXZrbVpkWEVMUkxUck92cUczNV9Qa2lMR2RvUEthZGlpTU1LUGotb0dVNUgtc1lFWW0?oc=5",
-      "source": "Yorkshire Post",
-      "published": "2026-08-26T07:00:00.000Z",
-      "summary": "Sheffield United and Derby County 'vying' for signature of Southampton's Ben Brereton Diaz &nbsp;&nbsp; Yorkshire Post",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Derby County target Hamza Choudhury transfer as Rams step up signing search | Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTZlcjkyWVA0Mk9GNEY2T0pydUlFUnpSZEV1enFndndTRURiSmo0MXRjb3JiU0tZNFluUlZWOWY3aTU5bTBBc19WSnRCRHA5MlNqS1BYbldHSG9ydmkwRTA2SVNYWkNYSUdtSG8xV3F5bEhIYVZ0Ykh6ZHljRkVzbmFsSllrdV95Q1oyajZZb25CSzNQME41RTlyV3FKZkRCQ1NwQjl2enZZZFU3dVE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-25T07:00:00.000Z",
-      "summary": "Derby County target Hamza Choudhury transfer as Rams step up signing search | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Derby County transfer state of play amid triple pursuit and John Eustace speaks on duo",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZi1HdnA2T2VmZkpuMGpXQ2l5RWhZQm5EaXZTQmFkLXNMb2d5Wm5Ha2FxdTBLVkJJTlZYNjlTTkZ3V1dOR0R6T29NZERwSnNYUUpOQUViWlRPUU5ZN0FLc3hzMDZORDY0bERWZW9yZ2hfcEFqZ2pZN2FDZl9IeDB4UXdJY2hncF9pTkJxOXYxbXAyTjd1bmQyQngxUzhzSnpXVk1STW9LUU9YUQ?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-24T07:00:00.000Z",
-      "summary": "Derby County transfer state of play amid triple pursuit and John Eustace speaks on duo &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "West Brom stance on Derby County target as absence explained amid transfer claim",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS1FuWVlIcGxjVWZfM0dSWmxaZnJjV2N5Zy1TUlJva3lZMDNOcVVpVWVQa1M3TFpsM2JVbllabEM4cEw3NkUwR2I1ZDdaRnI1Y2ttVWJpOE1KOTZqUnNHbzFkamJpbEtnQnRhb1B1TXlUaF9ub1dobVRiRmptUUVRT3JUeHhYTkJDUG1fYXJCQlM4eU9zZFREX0VHc1pnajY0dHI5M0R6bERqalBE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-24T07:00:00.000Z",
-      "summary": "West Brom stance on Derby County target as absence explained amid transfer claim &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
     }
