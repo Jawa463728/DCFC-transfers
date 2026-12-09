@@ -1,20 +1,26 @@
 {
-  "updatedAt": "2026-12-08T15:41:44.985Z",
+  "updatedAt": "2026-12-09T01:27:48.187Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 4,
+      "mentions": 3,
       "score": 92,
       "context": "Multiple recent reports"
     },
     {
-      "name": "Leicester City",
+      "name": "Turki Alalshikh's",
       "mentions": 2,
-      "score": 92,
+      "score": 76,
       "context": "More than one recent link"
     },
     {
-      "name": "Turki Alalshikh's",
+      "name": "Leicester City",
+      "mentions": 1,
+      "score": 69,
+      "context": "Fresh media link"
+    },
+    {
+      "name": "Simon Jordan",
       "mentions": 1,
       "score": 43,
       "context": "Fresh media link"
@@ -26,19 +32,40 @@
       "context": "Fresh media link"
     },
     {
-      "name": "Gary Rowett",
+      "name": "Ben Brereton Diaz",
       "mentions": 1,
-      "score": 27,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Betting News",
-      "mentions": 1,
-      "score": 27,
+      "score": 34,
       "context": "Fresh media link"
     }
   ],
   "stories": [
+    {
+      "title": "Simon Jordan Backs Alalshikh's Derby County Takeover Plans",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZi02ZVJ0VzVCcnVsTW0wRGtTTml2VkVwOGVIVktxQk12Y2VIdTJJbmhNNXBoTUIxR0dTekx5N0ZqNFBTUmJzdWZpQ3NkY0YyRFpQR0dkb3pNTElkQ25TQ0w3ZG5IT2xPRWRN?oc=5",
+      "source": "Demokratis.co.id",
+      "published": "2026-12-09T00:56:50.000Z",
+      "summary": "Simon Jordan Backs Alalshikh's Derby County Takeover Plans &nbsp;&nbsp; Demokratis.co.id",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Derby County Records £22.2m Loss as Clowes Funding Rises",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hOXRZV0hDSUsydTFzMTNLVm9hWHdiZXJXVW1VLXo4NDZ2Y1BHbnI4akttaHBzMWNsakZlakR5NmRnY0hVSnRyckxUTmhEVW5Xb2xGVWxRd0p1XzJUajJ5NG5JZzdyelIzU2ZZMV95eEZBMldBMmltZmhn?oc=5",
+      "source": "Demokratis.co.id",
+      "published": "2026-12-08T21:15:00.000Z",
+      "summary": "Derby County Records £22.2m Loss as Clowes Funding Rises &nbsp;&nbsp; Demokratis.co.id",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR25XdzN0OFhqc3hoWjRpNnc1MzE0QUlzQ24wWWh2WktBMW5FbGJnQjJiWlA0OW5RWDBfaUdIRVZJY1RPbWxHeHpXa2QybUNBV05ZOG84dkttakFvenF2d1lqSnlQbFVGRGk0bWFkbjNySGtkRERyeGt2ZnBLTmd0TzVLQ3FERUZ2Y1BhQ3dRT09RRC1sbG1iYW9QVTlLMDhRY2ZzUGNSbmtWT0l2?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-08T16:45:00.000Z",
+      "summary": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
+    },
     {
       "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
@@ -47,6 +74,15 @@
       "summary": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHpHM1pkWUU2V2tlQlVydVNTektRUHZlVzhFSWNsRUVQU0ROejV3d2l4X0lDc09MREhOM1JWVFVncnd6NDNnakVyeUt4QmsyZUJWbFk3SWMyTTQ5b0hTQmdzLXZQMGJKWUZtMU11cG9uZ1N4TDdZejVmVzE0c3dOTWd2Y3FPeXM?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-08T13:51:58.000Z",
+      "summary": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "EVENTS: December Signing Session Sold Out",
@@ -67,24 +103,6 @@
       "type": "rumour"
     },
     {
-      "title": "Tributes paid to adored PE teacher and lifelong Derby County fan",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdXZYQ1R2bXhmdzJzTzc4Z3QxLWtBeHdMWXNLVVFyOWJxcXRSd1BmYWc2UjlGb2hwQXFLNkJwUXpnNDRRVm5IX3ZpSnpEWm01MlRqZTFFY0cwSmdnMUdzTUpyM1FZY3lEM1V4T0xob0lSb0ZHZ1BlUzJYVlNVT1Q1WGJ3RXJTM1N1V2o2YVBzdmMwZlHSAZgBQVVfeXFMTWpFSDVOTjU4eGw4VHlBb09KM3V0b01Gd2tOV0JHQTdYTV9xVEJ6eEs0bGtEdllaU1pnLTNEeHJhZHdUZ0FKOExyTjB4OTVMbnR0SUtxcGdjM0pSLXhtbE1XVkpOdU9uRWRCMUpJTW1tSzBmY3NhY0loWWhqcENhWExvY3d3NndQVEpHWkVPcGVHLVBidXk0aV8?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-07T16:37:00.000Z",
-      "summary": "Tributes paid to adored PE teacher and lifelong Derby County fan &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2dYVGZlcklMejdmZE5NM3l3WnlZRW9yNDBrZVMtMHRTWDFRdlB5SG9zNTBwSmFCbVd4clM1c0Jqbnp6RVd0X1hKamNlNTJMLW1HaGsybTFZR2d4Z3JvdXlEa1dhR1FvMEpHOThSYWdfR0tHbDNpSWVRYzc5cmFsNmhpVG1aSlI3MjNsNUw2bVBUMVVHSTdlWUJKdERtY3pMWjhmMWJHakFlR1VrR09HY1BCQQ?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-07T16:07:22.000Z",
-      "summary": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "David Ozoh responds to Derby County injury blow as midfielder makes promise",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0k0UWRLcjBNVm0ySlBZLUVfNzVWdEkySEhMLWExRF9icEdMRGJzY3BHWWxNSlk1YkJqMTY0QmhyNDRMbmFBYjRTVzVqYllZdzFicEdieXpNU25IcXN2NVA5NkxFQ3hkdm5EamFxeDMtTWRta3lvSURFVXNRWXUyb0NkQTdNS3VOUFJOa1h6NHpWMTR0dXEwMGRmTVdkUDhXdG1LTl930gGrAUFVX3lxTE1za0twNTZvekk0RkJUVHI2S2ltMEVKc1VEZllaaThBd0paR0VXVGNqZlM5dGlkNXV3UzlEbmoyZV9ZdGptMWNfczNYREVkenItSjFOMWhMcnVkYzZLWGxBaFh4NHlPeHFjWXY4RVRDZ2RsMVg1c0RxNk5SM3BnaUFGMTdqMV9uQlBFSlFWNFZrcjZMb2J0S2lpWGdPRVJ5RnZ2SXNmMk1RVkxHRQ?oc=5",
       "source": "Derbyshire Live",
@@ -99,15 +117,6 @@
       "source": "Sports & Betting News - bet365",
       "published": "2026-12-05T16:03:55.000Z",
       "summary": "Five contenders to be the next Derby County manager &nbsp;&nbsp; Sports & Betting News - bet365",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "John Eustace issues David Ozoh injury update as Derby County face anxious wait over midfielder",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUdQRXNyNGhnWDhhRlBFcVdXcUNNdnBUZmhmZ3VZYm1lb3hGaWFPVFBnbExfWFRzSXlSeVMzQzFnS1RtX0lrR1VwQ0ZFRmpDeEwwOXBMM0dsejhEOXhRZThHU2FiNWMtSDdYQlZHYUZHUUNXazFiRWFwcS1JTm5pZjdfM1Z6ZnJtS3pkdy1LS01SRHlQUEs2NDdickRlUjhyX05J?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-05T15:39:00.000Z",
-      "summary": "John Eustace issues David Ozoh injury update as Derby County face anxious wait over midfielder &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -319,15 +328,6 @@
       "type": "news"
     },
     {
-      "title": "Derby County free signing opens up on John Eustace conversation and Rams game-time",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTZGb3liT3h4UTRnelNrVFpKclU1dWt5NjZnVTRBX01oYUNRTkxEczVIckFfMkJDclhuOFZRVjBISm9HaE1QNzcydE9RcHAzalFSY2RjV0FBZjl4ZkdULTJMOUJHWVRoU0xScHNRdFNEMlRfY0JFU0Nyb3JISGpXM2pqcnZnaTRfdGJsdVhaSEJudnphWnIxY2c3YTZOUTBJYWhMVg?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-10-13T07:00:00.000Z",
-      "summary": "Derby County free signing opens up on John Eustace conversation and Rams game-time &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "Blackburn Rovers revive pursuit of former Derby County prospect amid recent U21s trialist outing",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0RxMVNQNU9wRE5lQzg4c0Nxb3BrZ21ac3ltaG9wc3RLOXh3dDc1U3Rmb1pTZ3Bpczl3LWtOQjlWRHJuYTZYbzRyMl9GZ1NhaDlWRTMyZ3VQUU93dWFvTHBVV3prWXhkWnRLLUIxUThob3p4d1oxY05fMDY2UmpVSF9TY1RUamhyTy1QbWVHRQ?oc=5",
       "source": "Yahoo",
@@ -398,15 +398,6 @@
       "summary": "Derby County’s future is increasingly blurry &nbsp;&nbsp; The i Paper",
       "image": "",
       "type": "news"
-    },
-    {
-      "title": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUtOLW0zN3ZvRWI1OHVGXzZtX0c4MHgwS2h6c3VGcTRPQU15YmNQdzFSOTNraWZsdXoxb0Y1MldkV2l3bnlXUVAwMGFDUTdFWXFxZVp1TTVkMTljY2h6MUl3VjQ5X0FVWHVNWkhmYUUxUThiRlkwVnJsYUFUcDJPUFdBOXNlSUhFbFd2ZnNzY2dlYlRISHNr?oc=5",
-      "source": "Yahoo",
-      "published": "2026-09-11T07:00:00.000Z",
-      "summary": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse &nbsp;&nbsp; Yahoo",
-      "image": "",
-      "type": "rumour"
     },
     {
       "title": "TRANSFER NEWS: Goudmijn makes Swiss loan switch",
@@ -526,15 +517,6 @@
       "type": "news"
     },
     {
-      "title": "NEW SIGNING INTERVIEW: Henrik Meister",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Fei1zdWN3OW5UU25TVHBmM1dQbzBNNmNETFFfaEtJb2Y2UG02RVdWTXlQUHgxa18xZjhfT0dXQzREaGUyT3MydkoyOS1QVGFwQmpad2FjQ3FRazRwRlBjaWRPSjViQkhrRVh4dWV6eXk2THdJMnNNM3pjLTI?oc=5",
-      "source": "Derby County",
-      "published": "2026-08-30T07:00:00.000Z",
-      "summary": "NEW SIGNING INTERVIEW: Henrik Meister &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "Sheffield United set to sign Leicester City utility man after Derby County transfer interest",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0lvU1o3OGRxaUpCUTF6MG0xc1dnaGNVX25QTUtiSDc1XzdfTU5pOTdlakZ5OXVOM3NHVURFM0xPXzVFWmtFbHlaSjNUMl9iRDY0Z3lGSUhVRER5SU9FMDBVaFJORURYNzhwYTlqS3V1czRFdHdyN2xUVjAyQWNmT2tXandwTFVPdU1R?oc=5",
       "source": "Yahoo",
@@ -578,6 +560,24 @@
       "summary": "Russell Martin responds after Hamza Choudhury linked with Derby County transfer &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
+    },
+    {
+      "title": "Ben Brereton Diaz transfer latest as Southampton boss delivers update on Derby County target",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHF3NVhhVWlFRTBjdk1xOFdtNE9rZG45VnlHeklFblZNaTdWZWV5NXlBSTE5OV9TSjNEckI2SzVUeVkxSlR5dURxUEpuTHNWdXJHaVBKY21ndEJ3ZURrSzdsQ0lrVVZ1SHZsUDV2VmJsd0NSWUs1M1lNVTU3ZmhrSHBWZUduTVNmMzZZYnhtZFNwM0tISHNidlJHLXNlZ004RUJEY1NZRlA5NFE?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-08-26T07:00:00.000Z",
+      "summary": "Ben Brereton Diaz transfer latest as Southampton boss delivers update on Derby County target &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Sheffield United and Derby County 'vying' for signature of Southampton's Ben Brereton Diaz",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeU9FQkdmMUNqTldSaEJaZE5TZ1NvNWw3amJjLTBmZ19BU0RWMUkyVmRHZnZya2IyQXJQMUxfMHZZTHpFdXVFY29YM0FmSlJndFhBT0UxN0Z5b19ZOUlNcnNQWkR0ZEp3c18tMUYxWG11TDZpSEdwa3pKMEhpYTBPUkF5aXZrbVpkWEVMUkxUck92cUczNV9Qa2lMR2RvUEthZGlpTU1LUGotb0dVNUgtc1lFWW0?oc=5",
+      "source": "Yorkshire Post",
+      "published": "2026-08-26T07:00:00.000Z",
+      "summary": "Sheffield United and Derby County 'vying' for signature of Southampton's Ben Brereton Diaz &nbsp;&nbsp; Yorkshire Post",
+      "image": "",
+      "type": "news"
     }
   ]
 }
