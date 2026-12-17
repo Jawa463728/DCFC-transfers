@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T02:46:36.074Z",
+  "updatedAt": "2026-12-17T08:57:02.190Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 5,
+      "mentions": 3,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -20,19 +20,19 @@
       "context": "Fresh media link"
     },
     {
+      "name": "Sheffield United SOS",
+      "mentions": 1,
+      "score": 43,
+      "context": "Fresh media link"
+    },
+    {
       "name": "Premier League Cup",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
     },
     {
-      "name": "Manchester City",
-      "mentions": 1,
-      "score": 34,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Leicester City",
+      "name": "Al-Sheikh BUYING",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
@@ -157,11 +157,11 @@
       "type": "news"
     },
     {
-      "title": "3 positions Derby County must strengthen in January as Turki Alalshikh revives takeover talks",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRXNBQUZWd0U2d0laZy1OMlhLWHhXLWVGbmUxYVAtbXFzNm5SR1hQb1R1R2NJMm9mbWdXMEljY19rRlNTaldYZlBLSXFxOWFqUEpWczU5OWt4S2l3RzNERjlOcWk5dVJYQ1Z0NUhrUVVkeGJRRUhEUVEwUlpyV2gxbjdLMA?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-07T12:35:23.000Z",
-      "summary": "3 positions Derby County must strengthen in January as Turki Alalshikh revives takeover talks &nbsp;&nbsp; Yahoo Sports",
+      "title": "Simon Jordan BACKS Turki Al-Sheikh BUYING Derby County after REVIVING interest!",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbF9vZTlLckVjZDRrVERCUlV3UTVJMUhnQ0JDM0NlRUZncmtELU9EX3MwX2xFblc2X2d3XzUyR0FSaFdrZGJUbDhaQVB2NkR4QU91S2c5ekhqUHItX3hmZjF5UFRKeGw0MjBVS2RJSlVFWHFvczNUS2trbTdhcHB0ejVLNGprc1hoZjlxRFVfclNQVk9oOHA4LVFlZWplMFAweGFPRGthbWs?oc=5",
+      "source": "GhanaSoccernet",
+      "published": "2026-12-08T08:00:00.000Z",
+      "summary": "Simon Jordan BACKS Turki Al-Sheikh BUYING Derby County after REVIVING interest! &nbsp;&nbsp; GhanaSoccernet",
       "image": "",
       "type": "rumour"
     },
@@ -193,15 +193,6 @@
       "type": "news"
     },
     {
-      "title": "Alalshikh and Derby County: takeover interest returns",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUtPdFZxY0pWOF9BUTJtRW5RaENReU1ZVFh2bnBWTXdQLWhLSXJTRzc2blFyUXB1MzFhS0lTeTlmbUttU2JVSm1pSi1SM3Y3VktvRU9IaXZvRjM5bG80NDYyaXcxeEhWblM0TnNBaGR0MmFseXhzUW9Ra0RIWXg1clJQNDhSVzNWbE1yOUEzYm5US2t3Q29kRi1HNXpfVzAwbFgxdzBTU0Fza3Z1VGNVcXkwS0NGazA?oc=5",
-      "source": "KarloBag.eu",
-      "published": "2026-12-05T02:32:49.000Z",
-      "summary": "Alalshikh and Derby County: takeover interest returns &nbsp;&nbsp; KarloBag.eu",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGN2t3cW1BbXpjU3dmaHhMWTNuOG9NWTRTcWF6ZHVyQXFoOEQyYWh0WDRJbjdxYk5wVDhIX1g1aHVUZS03NjFmOERKV2JId3gyUU1vNHBieDgwQWlxNi1keUppdU5zYWli?oc=5",
       "source": "BBC",
@@ -218,15 +209,6 @@
       "summary": "Saudi boxing chief Turki Alalshikh reopens takeover talks with Derby County &nbsp;&nbsp; talkSPORT",
       "image": "",
       "type": "rumour"
-    },
-    {
-      "title": "Leeds United's Jayden Lienou wanted on loan by Portsmouth and Derby County",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2NTdFMkhNTl9ORzM5SGlxRjdyd2RybV9YYnFzbmljZm1nNGlKcncxc1NwZk5VcVRDRGVkM3VKY1psLUZqV2hxVWpTckJWOEk?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-01T10:49:00.000Z",
-      "summary": "Leeds United's Jayden Lienou wanted on loan by Portsmouth and Derby County &nbsp;&nbsp; 懂球帝",
-      "image": "",
-      "type": "news"
     },
     {
       "title": "Former Derby County boss Gary Rowett linked with Championship return",
@@ -261,6 +243,15 @@
       "source": "Derbyshire Live",
       "published": "2026-11-19T08:00:00.000Z",
       "summary": "Derby County loan watch amid transfer wish, Owen Eames scores again and Kenzo Goudmijn makes mark &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Steven Gerrard sent Derby County job advice as ex-Liverpool star issues verdict",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOU1xTE4xc09FSjkySHJ5TUlrbUtXWXRnVmlzMmotV3gtYjdSeTdldkRlcXlBVTVXbmxkdWFobW9RVmV4SWk1cGU4QURzdlRCOElaazhQTmQzVmRmTklxQnlReHBGUGpSVllvemVzb1lub0NnWFJkYl9OX3NSUGpIQjF5Z3FxT3ZVTl9pQ1pXTDRVbHpHRkpVWmJLNXBxeEJvNjVxMG5BZVllZw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-11-09T08:00:00.000Z",
+      "summary": "Steven Gerrard sent Derby County job advice as ex-Liverpool star issues verdict &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -317,6 +308,15 @@
       "summary": "HALF-TERM: Signing Session and Pride Park After Dark Sold Out &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "Derby County's transfer stance validated after 'silly' bid as trio answer Sheffield United SOS",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGo1bU91U1lIeGZpTmJ5c0t2cE5YTEhjVkxhTHFXSXU2WTJOYTJVY0RsOHNmdWk1TDF5NEtNMVZlTlFuNUJoVnZLOFE1RUFlWlBMbkFiSEx0UGgxNmsxb0NHQk5TcmkyaWxOY2J6QjBDQWFyd3p2aHFNaG5jbW93Umc4NjBpWUNpUGxselhQVjFQM1VwcmlJOUN5Znk2OXhlWmR6YzR4UQ?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-10-25T07:00:00.000Z",
+      "summary": "Derby County's transfer stance validated after 'silly' bid as trio answer Sheffield United SOS &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "Derby County dodged bullet by not signing West Brom man in the summer window: Opinion",
@@ -472,15 +472,6 @@
       "type": "news"
     },
     {
-      "title": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUtOLW0zN3ZvRWI1OHVGXzZtX0c4MHgwS2h6c3VGcTRPQU15YmNQdzFSOTNraWZsdXoxb0Y1MldkV2l3bnlXUVAwMGFDUTdFWXFxZVp1TTVkMTljY2h6MUl3VjQ5X0FVWHVNWkhmYUUxUThiRlkwVnJsYUFUcDJPUFdBOXNlSUhFbFd2ZnNzY2dlYlRISHNr?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-09-11T07:00:00.000Z",
-      "summary": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse &nbsp;&nbsp; Yahoo Sports",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "TRANSFER NEWS: Goudmijn makes Swiss loan switch",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlU3MGhDQm5QTDRXUjBTQTUwczlWWHRYNGlwMFBjQ1Y3VFotZDNuSTZKbW5sTVJsOTFRV0NLQkNHZEp4UlNVN3FLUzNUNGVhWnZsTVhEU2pyR0pnS2ZwT2Q3TzhMdWZCQnRhUU9jcFV1OGZMcXhaOW9saGhXbDFXX08tRTcxMEZOa2c?oc=5",
       "source": "Derby County",
@@ -578,6 +569,15 @@
       "summary": "SIGNING: Henrik Meister is a Ram &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOC1kTWt5V0MyRU5pUkpKSWplc2lzNFlLY2Y4TUprUEl3ZU1tYjl5NWRqbjJ4a1Bvc2FVOW51ZnFUcGVCcDBOSXN0Ml9lMkU0QUVKendTSTJCOUlab1hQaC1UT25JOVJrN1MzMVhKTmFBT1VGbG5pLXlCYkVkVlR2clBrc0ZTTHpwMXdFazc5WGNWYV9rOHdYTTlUN3lOLXlZMDNHdEJEcw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-08-29T14:26:06.000Z",
+      "summary": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
     }
   ]
 }
