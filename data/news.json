@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:34:27.112Z",
+  "updatedAt": "2026-12-18T20:00:36.675Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
@@ -20,25 +20,34 @@
       "context": "Fresh media link"
     },
     {
+      "name": "West Brom",
+      "mentions": 1,
+      "score": 34,
+      "context": "Fresh media link"
+    },
+    {
+      "name": "Oxford United",
+      "mentions": 1,
+      "score": 34,
+      "context": "Fresh media link"
+    },
+    {
       "name": "Premier League Cup",
-      "mentions": 1,
-      "score": 34,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Al-Sheikh BUYING",
-      "mentions": 1,
-      "score": 34,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Manchester City",
       "mentions": 1,
       "score": 34,
       "context": "Fresh media link"
     }
   ],
   "stories": [
+    {
+      "title": "Eustace Demands Transparency Over Derby County Takeover",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12aDA2MkQ4NmxiSGt3UWRxUERtcFJmaElYTU5yOGh4WHNyaTJXTk9ubWE2QXlta2trN2NTam1xdmNHUHQ0cU5QNFMwNjN0aXdCaHQtUHlaOHdCMVQySFdEbkJzYndVUDhfQ3c?oc=5",
+      "source": "cwibc.co.id",
+      "published": "2026-12-18T17:39:00.000Z",
+      "summary": "Eustace Demands Transparency Over Derby County Takeover &nbsp;&nbsp; cwibc.co.id",
+      "image": "",
+      "type": "news"
+    },
     {
       "title": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLTRQdTd1elY0LXh3QnF3S3ZSd05xN2Y5dDZTbTJOcXlxQTc3cHppb0g5dDNaOUVibkRFdy16TkhfM0RzWUtzMjRyWFJTMTF4LWZ4a3RpVi1scFc3RlFZNVNVUW9Pa0RocXIybHZXMGJyUUFoRDlRVklSRXhETDk4dG9CTDdMYU5sbThpSGdfbFBfYTl4YTZWXzRRNGU5RzEtd1dNY3c2NHrSAa4BQVVfeXFMTmVmNnJPX1lLQThZNVhfOUh3a1hwVHFIcnlfYjNGZTk4NUxXMTRDMDEtWlNDZkNRb3dfTTU0Zy0tVnZRbE10My1PZ0ZaN0EzM0NBMHZhVzhhSndtNFRKb3V3R1dKM1k0VHlVZXg0SHF5SXJHU2M3TWFqVEZfZmt3eTJpNWQ3aEJvcEY5MVptUUhfV2wzb0ZfTmNNNjZvWUlhbFhVbjhyN0pCNDBfLTBR?oc=5",
@@ -94,6 +103,15 @@
       "type": "news"
     },
     {
+      "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-15T12:28:34.000Z",
+      "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "rumour"
+    },
+    {
       "title": "Get Derby County Premium coverage for £1 for 4 months with our winter offer",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXg4YUZhS0lrYmlLWmY2aWt5YU5YSmVOX0NkRURFSDFSNE9kS24wdUxKbzZTSGtJRkFCN1QyWEhDbXc5azBVczBWelZRRHlpWXNQcW9maWtyQ1RMQTBYT0ozQWt6ZUVQMUllR09ZVDNSdzh1bVczR1dFbmhvdkNoRG1Vc2Zjak5VYUZjUnhFV1hpT0lkN0taNkVwZFdXM0h6el9yWg?oc=5",
       "source": "Derbyshire Live",
@@ -135,6 +153,15 @@
       "source": "Derby County",
       "published": "2026-12-11T08:00:00.000Z",
       "summary": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50bFlSZVdJNkxUVTN6SGoyNF9aZ2F0NG5TcWtDZXN4dzJJMU9oUzdsLXVHR2N4MF8weU1lSjdwZ3h3NDhYSVVRRHdSbWQzRDB5VW1iOTV2WWVwdnM2SW1RYXJKRGNlUUFh?oc=5",
+      "source": "BBC",
+      "published": "2026-12-10T08:00:00.000Z",
+      "summary": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover &nbsp;&nbsp; BBC",
       "image": "",
       "type": "news"
     },
@@ -549,33 +576,6 @@
       "source": "Derby County",
       "published": "2026-08-30T07:00:00.000Z",
       "summary": "NEW SIGNING INTERVIEW: Henrik Meister &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "SIGNING: Henrik Meister is a Ram",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XYlFER2JXTUppcnpSekRnWXVhc19yQlN3cWh2T3lFMHJ5akZjak5jbWhKN1FYOHltS1hFSVh2VHdReGFobWNXN3Y4NzhmTzRZYlo3OEZLNDBHdlFoWG1GLWFWNzFCeWhONFN5amdTRjZUZzVWT3c?oc=5",
-      "source": "Derby County",
-      "published": "2026-08-30T07:00:00.000Z",
-      "summary": "SIGNING: Henrik Meister is a Ram &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOC1kTWt5V0MyRU5pUkpKSWplc2lzNFlLY2Y4TUprUEl3ZU1tYjl5NWRqbjJ4a1Bvc2FVOW51ZnFUcGVCcDBOSXN0Ml9lMkU0QUVKendTSTJCOUlab1hQaC1UT25JOVJrN1MzMVhKTmFBT1VGbG5pLXlCYkVkVlR2clBrc0ZTTHpwMXdFazc5WGNWYV9rOHdYTTlUN3lOLXlZMDNHdEJEcw?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-08-29T14:26:06.000Z",
-      "summary": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "ACADEMY NEWS: Allen makes Halifax loan switch",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWQwel8xSU5KYmU4T29taXFQdUxPUHFic0dsdkFCZWpjcmhCVVdkdS1JWkFrVi1NbW1DdUlEN0JVSjVIOHZoNlV5SktiMlZZQzdDUURZRHk4ZzdDVFBBY2NtU2RFNVlfS3hOYXdjbHQ3Z09QZEpQRVpEMkVTOEY3UjFWUjg5TFE?oc=5",
-      "source": "Derby County",
-      "published": "2026-08-28T07:00:00.000Z",
-      "summary": "ACADEMY NEWS: Allen makes Halifax loan switch &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     }
