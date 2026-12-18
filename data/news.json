@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:42:08.007Z",
+  "updatedAt": "2026-12-18T08:52:15.270Z",
   "targets": [
     {
       "name": "Turki Alalshikh's",
@@ -220,15 +220,6 @@
       "type": "rumour"
     },
     {
-      "title": "Leeds United's Jayden Lienou wanted on loan by Portsmouth and Derby County",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2NTdFMkhNTl9ORzM5SGlxRjdyd2RybV9YYnFzbmljZm1nNGlKcncxc1NwZk5VcVRDRGVkM3VKY1psLUZqV2hxVWpTckJWOEk?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-01T10:49:00.000Z",
-      "summary": "Leeds United's Jayden Lienou wanted on loan by Portsmouth and Derby County &nbsp;&nbsp; 懂球帝",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "Former Derby County boss Gary Rowett linked with Championship return",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1BnN1RQNXU2RUt4YlVEZHptWUd5M2NYVTI0cktnTlhMOFBKRFF5dUFQTnE5NjFpb2x5X1Nnc3lzVzZUN3JrRUhGT3pienlUR0FUbGFnWmtTLTFFamhCMmNPSVlCZmRuNURrQjZzSjdJZFZTck85UzdMd1lIQTYzS2JXNWtKemVFbUlMcXI4eTdGWjVfMEtyQ0ZGbWJ3R1NGcWc?oc=5",
       "source": "Derbyshire Live",
@@ -274,20 +265,20 @@
       "type": "news"
     },
     {
-      "title": "ACADEMY: Halliwell heads to Worcester on loan",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVBZZHJ4QlFrcGJDY2R1Z0lfRTYzVDR4bFZUelYwOXpkTWtOSkEzN3kzNUgyZE1FM2VMalJMM28tUmVvZ3dvNm55bEdjTFhuNm9fUF9PVkc3aGtLWDBOV2M2c0gtcDJTbWN0QWpKcE93WmJESXU3TWJlY0d2ckU3RmQ5aG9xV2c?oc=5",
-      "source": "Derby County",
-      "published": "2026-11-06T08:00:00.000Z",
-      "summary": "ACADEMY: Halliwell heads to Worcester on loan &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "ACADEMY: Banks makes Stafford loan switch",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
       "source": "Derby County",
       "published": "2026-11-06T08:00:00.000Z",
       "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "ACADEMY: Halliwell heads to Worcester on loan",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVBZZHJ4QlFrcGJDY2R1Z0lfRTYzVDR4bFZUelYwOXpkTWtOSkEzN3kzNUgyZE1FM2VMalJMM28tUmVvZ3dvNm55bEdjTFhuNm9fUF9PVkc3aGtLWDBOV2M2c0gtcDJTbWN0QWpKcE93WmJESXU3TWJlY0d2ckU3RmQ5aG9xV2c?oc=5",
+      "source": "Derby County",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "ACADEMY: Halliwell heads to Worcester on loan &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     },
@@ -553,11 +544,11 @@
       "type": "news"
     },
     {
-      "title": "Derby County striker turns down deadline day transfer - Sports & Betting News",
+      "title": "Derby County striker turns down deadline day transfer",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVBoWnpsRlpDSDlTdEtCMmRzemtDUy1vTE0tZC1lZ0RlOWdPX0NRNmNDaG16RWkzVVEwczNicWxFOWVvQ0U1UERITXpSTjJnR0RucXM4Y0tmcVVxTWRIUWNYd054VFQtOXV6dVQxZzFjX2lCVGZvWG95SFI1WEwwVHNvVXdDcWVtSXZHVXI3WlRGOHpkMVp5YWo2ZG5wMF9ZNzNGTUdUclhkc0tXQkpoSg?oc=5",
-      "source": "Sports & Betting News - bet365",
+      "source": "news.bet365.com",
       "published": "2026-09-01T07:00:00.000Z",
-      "summary": "Derby County striker turns down deadline day transfer &nbsp;&nbsp; Sports & Betting News - bet365",
+      "summary": "Derby County striker turns down deadline day transfer &nbsp;&nbsp; news.bet365.com",
       "image": "",
       "type": "news"
     },
@@ -578,6 +569,15 @@
       "summary": "SIGNING: Henrik Meister is a Ram &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOC1kTWt5V0MyRU5pUkpKSWplc2lzNFlLY2Y4TUprUEl3ZU1tYjl5NWRqbjJ4a1Bvc2FVOW51ZnFUcGVCcDBOSXN0Ml9lMkU0QUVKendTSTJCOUlab1hQaC1UT25JOVJrN1MzMVhKTmFBT1VGbG5pLXlCYkVkVlR2clBrc0ZTTHpwMXdFazc5WGNWYV9rOHdYTTlUN3lOLXlZMDNHdEJEcw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-08-29T14:26:06.000Z",
+      "summary": "John Eustace issues Henrik Meister update and sets Derby County transfer deadline target | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
     }
   ]
 }
