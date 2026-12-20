@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T05:32:47.945Z",
+  "updatedAt": "2026-12-20T11:06:30.735Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 5,
+      "mentions": 7,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -20,21 +20,21 @@
       "context": "Fresh media link"
     },
     {
+      "name": "West Brom",
+      "mentions": 1,
+      "score": 34,
+      "context": "Fresh media link"
+    },
+    {
+      "name": "Oxford United",
+      "mentions": 1,
+      "score": 34,
+      "context": "Fresh media link"
+    },
+    {
       "name": "Premier League Cup",
       "mentions": 1,
       "score": 34,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Al-Sheikh BUYING",
-      "mentions": 1,
-      "score": 34,
-      "context": "Fresh media link"
-    },
-    {
-      "name": "Gary Rowett",
-      "mentions": 1,
-      "score": 27,
       "context": "Fresh media link"
     }
   ],
@@ -103,6 +103,15 @@
       "type": "news"
     },
     {
+      "title": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLTRQdTd1elY0LXh3QnF3S3ZSd05xN2Y5dDZTbTJOcXlxQTc3cHppb0g5dDNaOUVibkRFdy16TkhfM0RzWUtzMjRyWFJTMTF4LWZ4a3RpVi1scFc3RlFZNVNVUW9Pa0RocXIybHZXMGJyUUFoRDlRVklSRXhETDk4dG9CTDdMYU5sbThpSGdfbFBfYTl4YTZWXzRRNGU5RzEtd1dNY3c2NHrSAa4BQVVfeXFMTmVmNnJPX1lLQThZNVhfOUh3a1hwVHFIcnlfYjNGZTk4NUxXMTRDMDEtWlNDZkNRb3dfTTU0Zy0tVnZRbE10My1PZ0ZaN0EzM0NBMHZhVzhhSndtNFRKb3V3R1dKM1k0VHlVZXg0SHF5SXJHU2M3TWFqVEZfZmt3eTJpNWQ3aEJvcEY5MVptUUhfV2wzb0ZfTmNNNjZvWUlhbFhVbjhyN0pCNDBfLTBR?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-18T09:30:00.000Z",
+      "summary": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
+    },
+    {
       "title": "Sources: Derby County joined by Fulham and Coventry City in race to sign Jacob Shilton",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOGJvZzE3Z3VjRGNVV1ZrNC1FdHFXSWhMaXRseXBMMjlKVmNrLWV3T1hnQmdEQnlubXo4ejVZQnZVbW5vVGQ3bFR4el9WX0hMX0szLTJOUEd5bUpvMGYzR3VjdDRnOS1ZMXBGRTMtQXdrbDJ6Vll5VjdqWE90eTRZUlo5UFNSLU9BTFAzb2NTX1JvUTdGM0RuS2c3ck9jMFJJaUpGelNLNlJOWmxHdWlEcjlMb1VzOXBueEoyeGZUQXpERUJkU1ducDJ1SEY5QjFIRnVlS21fWQ?oc=5",
       "source": "Football Insider",
@@ -128,6 +137,15 @@
       "summary": "Derby County academy graduate Archie Brown eyed for sensational Man Utd transfer &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-15T12:28:34.000Z",
+      "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
@@ -164,6 +182,15 @@
       "summary": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover &nbsp;&nbsp; BBC",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1dvODlCQ2UtSXFTdk1OdFMyekFFcjlvZFRseXh6ME45cjY5T2tUYnRocFptUFdRV2FGMHlVejg2d0pqUlJqZE5nYS1OX1BxNzN1bUpRbXdfUTZLSGVHTnlLODVLLTh1MkY4UHZjM0dhZ3dGQkRkd0RrbjVrVTlSY3JBSEJBdFJlLWJfOThhSFloVkcxaW0tekRVRjhnV0NYOUMyOHBhbnRLQ3p4?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-09T08:00:00.000Z",
+      "summary": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "Five contenders to be the next Derby County manager - Sports & Betting News",
@@ -310,15 +337,6 @@
       "type": "news"
     },
     {
-      "title": "SIGNING: Defender Duffy joins Derby ranks",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRm1na19VamQzMWdheTBfZ0hvYnYtV3ZFX2p0ZlFjMnRDWUNnWmQzR0pYMzRoRFFEVkhTTlFOTjIyLWRDanpYSXZpeDFnOHNkTFBSTXlsc0NDb3RtQW5jclhLOXNMS3ZDUExDeDhNQlZFaVgzVlp4dllMLU12Slh5Nl93?oc=5",
-      "source": "Derby County",
-      "published": "2026-10-29T07:00:00.000Z",
-      "summary": "SIGNING: Defender Duffy joins Derby ranks &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "done"
-    },
-    {
       "title": "Shane Duffy joins Derby County on a short-term deal",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRVFROMVpib3d0WDE5TnEtNjF2R2RlaEpvNWJXMWRzOE9uM3d1T21TMWhGeTFhRkFmd01iMXI1QVJMWWo1ek9DM2ZodVpTY3Bkcnd6dUVfd2JocFFKeUZQWTBSUUFsS2hh?oc=5",
       "source": "BBC",
@@ -362,15 +380,6 @@
       "summary": "Derby County free signing opens up on John Eustace conversation and Rams game-time &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
-    },
-    {
-      "title": "Blackburn Rovers revive pursuit of former Derby County prospect amid recent U21s trialist outing",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0RxMVNQNU9wRE5lQzg4c0Nxb3BrZ21ac3ltaG9wc3RLOXh3dDc1U3Rmb1pTZ3Bpczl3LWtOQjlWRHJuYTZYbzRyMl9GZ1NhaDlWRTMyZ3VQUU93dWFvTHBVV3prWXhkWnRLLUIxUThob3p4d1oxY05fMDY2UmpVSF9TY1RUamhyTy1QbWVHRQ?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-10-13T07:00:00.000Z",
-      "summary": "Blackburn Rovers revive pursuit of former Derby County prospect amid recent U21s trialist outing &nbsp;&nbsp; Yahoo Sports",
-      "image": "",
-      "type": "rumour"
     },
     {
       "title": "Derby County's transfer snip shines again amid late drama as Rams problem close to breaking point",
@@ -567,15 +576,6 @@
       "source": "news.bet365.com",
       "published": "2026-09-01T07:00:00.000Z",
       "summary": "Derby County striker turns down deadline day transfer &nbsp;&nbsp; news.bet365.com",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "SIGNING: Henrik Meister is a Ram",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XYlFER2JXTUppcnpSekRnWXVhc19yQlN3cWh2T3lFMHJ5akZjak5jbWhKN1FYOHltS1hFSVh2VHdReGFobWNXN3Y4NzhmTzRZYlo3OEZLNDBHdlFoWG1GLWFWNzFCeWhONFN5amdTRjZUZzVWT3c?oc=5",
-      "source": "Derby County",
-      "published": "2026-08-30T07:00:00.000Z",
-      "summary": "SIGNING: Henrik Meister is a Ram &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     }
