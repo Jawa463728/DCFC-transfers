@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T11:06:30.735Z",
+  "updatedAt": "2026-12-20T16:06:50.449Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 7,
+      "mentions": 5,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -139,20 +139,20 @@
       "type": "news"
     },
     {
+      "title": "Darren Bent picks out Derby County January transfer as Carlton Morris defended",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlRULUc2WlYwRThKTFFsWDkwYzBmalZ6QS14NlQxd1A4Z2pGM1A4empCZWpoVWd6NFJ0OGJzUm9hdENkR19nTk43bERBTFplb1o3TF9FOFZNRXNMcDlZWGJJU3d6bHlXa3M3TEh5SjRSTGRheHVJdnBkWktaQndkRW91dGE0ZHpOTGdXdmtLRUpkUVZmMzN6alA3X0pUUUZDbFFhTtIBqgFBVV95cUxNSWNYVUpGc3ZxcVlNbUNPWXVYYzY5MkNTUTBPYmtpOU1ZaUo0bXlJMHNINEM4aXRmbWFrQVVQeENZUWYzWS1zSklWVkhCUGNsQTVXTzRIYmdGb1Z4bU9hQmE5RFlOLTVrQ2JEOFJrV3Y5bmh1VEZMQ1R5MXpibjJUTGt0a3hyTEJONzdiTDRIaUJhODhWblB3QU80cXZWUW5yaVVKOXUzUDlxdw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-16T11:16:00.000Z",
+      "summary": "Darren Bent picks out Derby County January transfer as Carlton Morris defended &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
       "source": "Yahoo",
       "published": "2026-12-15T12:28:34.000Z",
       "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
-      "published": "2026-12-12T02:27:05.000Z",
-      "summary": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
       "image": "",
       "type": "rumour"
     },
@@ -164,6 +164,15 @@
       "summary": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
+      "published": "2026-12-11T08:00:00.000Z",
+      "summary": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted'",
@@ -182,15 +191,6 @@
       "summary": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover &nbsp;&nbsp; BBC",
       "image": "",
       "type": "news"
-    },
-    {
-      "title": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1dvODlCQ2UtSXFTdk1OdFMyekFFcjlvZFRseXh6ME45cjY5T2tUYnRocFptUFdRV2FGMHlVejg2d0pqUlJqZE5nYS1OX1BxNzN1bUpRbXdfUTZLSGVHTnlLODVLLTh1MkY4UHZjM0dhZ3dGQkRkd0RrbjVrVTlSY3JBSEJBdFJlLWJfOThhSFloVkcxaW0tekRVRjhnV0NYOUMyOHBhbnRLQ3p4?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-09T08:00:00.000Z",
-      "summary": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
     },
     {
       "title": "Five contenders to be the next Derby County manager - Sports & Betting News",
@@ -216,15 +216,6 @@
       "source": "GhanaSoccernet",
       "published": "2026-12-08T08:00:00.000Z",
       "summary": "Simon Jordan BACKS Turki Al-Sheikh BUYING Derby County after REVIVING interest! &nbsp;&nbsp; GhanaSoccernet",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Derby County takeover notebook: Turki Alalshikh back in talks as January deadline set",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzR0TFRNY25JZlI4WDlIUm8yVmhCNTFPVTlpZkVkRWo2N0JkUkF3SGJOTTJlLTlORHRnNjRBZnJlY2d0RFBZX3RzUzZndENmV2padE1VVFB2UW9ZTmlHOHdEUGRTRXo0SUJaVklnNTRtck5Hc0E1TW1DZExMTnBoUmdYSkZ0TkJZWVhkNGlYNkdYRVFNZ0prdXRaZmVFQVJseF9yTHFyUElFVTVK0gGyAUFVX3lxTE9fdy1MU01BZGpKTHdIQzVJbVM2MG0xcUJLX3RGMW94QlpJSnZycDV3T2U5QmlucUNWcGhGRVRXald2b0VyNF8xSDRjNWFGR1piRk04SnhWbUNIRzQyQ015V3BPTGxhVVJCNmVEak93SjlGY2poVDBFMEVGUGJaYUV5UU9kMW9wUEFFVjFPRTd6LUhmOVZnVjBBRDJqVXpMLXdkbEJiOUNSVF9zT1JBckRHQUE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-07T08:00:00.000Z",
-      "summary": "Derby County takeover notebook: Turki Alalshikh back in talks as January deadline set &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
     },
@@ -319,20 +310,20 @@
       "type": "news"
     },
     {
-      "title": "ACADEMY: Halliwell heads to Worcester on loan",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVBZZHJ4QlFrcGJDY2R1Z0lfRTYzVDR4bFZUelYwOXpkTWtOSkEzN3kzNUgyZE1FM2VMalJMM28tUmVvZ3dvNm55bEdjTFhuNm9fUF9PVkc3aGtLWDBOV2M2c0gtcDJTbWN0QWpKcE93WmJESXU3TWJlY0d2ckU3RmQ5aG9xV2c?oc=5",
-      "source": "Derby County",
-      "published": "2026-11-06T08:00:00.000Z",
-      "summary": "ACADEMY: Halliwell heads to Worcester on loan &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "ACADEMY: Banks makes Stafford loan switch",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
       "source": "Derby County",
       "published": "2026-11-06T08:00:00.000Z",
       "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "ACADEMY: Halliwell heads to Worcester on loan",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVBZZHJ4QlFrcGJDY2R1Z0lfRTYzVDR4bFZUelYwOXpkTWtOSkEzN3kzNUgyZE1FM2VMalJMM28tUmVvZ3dvNm55bEdjTFhuNm9fUF9PVkc3aGtLWDBOV2M2c0gtcDJTbWN0QWpKcE93WmJESXU3TWJlY0d2ckU3RmQ5aG9xV2c?oc=5",
+      "source": "Derby County",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "ACADEMY: Halliwell heads to Worcester on loan &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     },
@@ -369,6 +360,15 @@
       "source": "Derby County",
       "published": "2026-10-15T07:00:00.000Z",
       "summary": "HALF-TERM: Player Signing Session and Pride Park After Dark To Return This October &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "ACADEMY NEWS: Rams confirm addition of outfield duo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnpZVmxuaFdwQnA0b3cxTW0zVzJ6OVlWLVJuWmRib2RYcFlWbFZsd1p6dHFPVGkzdFR1djNjWXV3LVlfUDJKbXp4VGlTRGxUaWtiQ1d2WjM2anZOaU80ak5TSXRCcHYxUk4zTEllcXhFVklTeUlEQTh4dk51UFBKOGZNY3kzWk1lV0NHaWhkZw?oc=5",
+      "source": "Derby County",
+      "published": "2026-10-15T07:00:00.000Z",
+      "summary": "ACADEMY NEWS: Rams confirm addition of outfield duo &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     },
