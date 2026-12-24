@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T14:50:45.651Z",
+  "updatedAt": "2026-12-24T20:24:27.007Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 6,
+      "mentions": 7,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -39,6 +39,15 @@
     }
   ],
   "stories": [
+    {
+      "title": "ACADEMY: Banks completes Chasetown loan move",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QVk2eTkyZGZEOWtzSW1BeTBBQV8teC1EVjZjYkpzc2syUlo2V2I2aVRyRzA4SGRidUpKTndtYUhVcmNxMGhwcmhjYThPX05CVlNSZFhCSnk3UjJ3Q2RFS3FGZ05ZZnRjN2Q4cXB6UXRLaHVUM0FqN19saEVmYlE?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-24T15:03:59.000Z",
+      "summary": "ACADEMY: Banks completes Chasetown loan move &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "done"
+    },
     {
       "title": "Finance Guru reveals the only thing stopping Turki Al-Sheikh's Derby County takeover",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEdDTXY1Z3FYS01YYndQaTVHLXVTQXlrdGVHSGU1eFA3b0ZBR2VmcjIzVnBiRExoY3BhaXhLZWJmdDNwaUxPN1VENVh4a0tPNDI0MWhDMDdjNnJzVmp5bHBNajY0dmc5bEZOSnl0Xzl6VUtGMkVpcjg3dmNYRkpmd1lsOFNzRjgwR1k3Wjl5OWc5RHU0WXhxVzUzLUpKTkF4UG5Wb0VzZDJjd2tzMXgzZjgwRGFWalFJeFVpYm5wY2k5MHRDekN4N2EzT2d5TzJlODV3TnM3Yw?oc=5",
@@ -187,10 +196,19 @@
       "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
       "source": "Yahoo",
-      "published": "2026-12-15T12:28:34.000Z",
+      "published": "2026-12-15T08:00:00.000Z",
       "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
       "image": "",
       "type": "rumour"
+    },
+    {
+      "title": "EVENTS: December Signing Session Sold Out",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-11T08:00:00.000Z",
+      "summary": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
     },
     {
       "title": "ACADEMY: Halliwell heads on loan with Stalybridge",
@@ -227,6 +245,15 @@
       "summary": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover &nbsp;&nbsp; BBC",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1dvODlCQ2UtSXFTdk1OdFMyekFFcjlvZFRseXh6ME45cjY5T2tUYnRocFptUFdRV2FGMHlVejg2d0pqUlJqZE5nYS1OX1BxNzN1bUpRbXdfUTZLSGVHTnlLODVLLTh1MkY4UHZjM0dhZ3dGQkRkd0RrbjVrVTlSY3JBSEJBdFJlLWJfOThhSFloVkcxaW0tekRVRjhnV0NYOUMyOHBhbnRLQ3p4?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-09T08:00:00.000Z",
+      "summary": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "Five contenders to be the next Derby County manager - Sports & Betting News",
@@ -409,15 +436,6 @@
       "type": "news"
     },
     {
-      "title": "ACADEMY NEWS: Rams confirm addition of outfield duo",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnpZVmxuaFdwQnA0b3cxTW0zVzJ6OVlWLVJuWmRib2RYcFlWbFZsd1p6dHFPVGkzdFR1djNjWXV3LVlfUDJKbXp4VGlTRGxUaWtiQ1d2WjM2anZOaU80ak5TSXRCcHYxUk4zTEllcXhFVklTeUlEQTh4dk51UFBKOGZNY3kzWk1lV0NHaWhkZw?oc=5",
-      "source": "Derby County",
-      "published": "2026-10-15T07:00:00.000Z",
-      "summary": "ACADEMY NEWS: Rams confirm addition of outfield duo &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "John Eustace spells out free agent transfer ‘need’ as Derby County crisis grows with another defender blow",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVQ5ZnFuNU43RGRWTkFYSm5IZTVsbWpXdkV5VkpFYm9rZjUzbzBTblJ3UlhCZGdVMTB5MzFWSDFTUV9Ob01YdGI5T0hpdVBtemVFdEFEc0FWUlVSc3Q3c2E5Z29hZjF1TjM5QWNQa2hQUEVnaU42Z05tWWQ2b1lBUG9zc3g?oc=5",
       "source": "Yahoo",
@@ -508,6 +526,15 @@
       "type": "news"
     },
     {
+      "title": "Eiran Cashin: Defender says Derby County still 'feels like home' after loan return",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00NzB5WFBoVDBUV19fbXBSVFU4dEdvb3pkeVlrQWROVThoQm4wNTJRelJEcXZVYkk4Vi1STW4zalptTnpyaTJnN2o3bXRmZzBSRmVFUFZQdjhrSEdFS1pnbzA4R1RtTUdB?oc=5",
+      "source": "BBC",
+      "published": "2026-09-18T07:00:00.000Z",
+      "summary": "Eiran Cashin: Defender says Derby County still 'feels like home' after loan return &nbsp;&nbsp; BBC",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "Derby County’s future is increasingly blurry",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUUE5WG5sbDFHTVZIMWdvUlF0WFYzdldTLUY1aERfZm13ZE5nTHFvOU91NThvblJYMTBnYnNId01wMWlCNEpoVnhlYm9zU2pNVEtYeDF6UUxkYWxIR19FZ2ZQbm1zUzQ2LVRKZmdaMzgzUjlzVk5OUg?oc=5",
       "source": "The i Paper",
@@ -549,33 +576,6 @@
       "source": "BBC",
       "published": "2026-09-05T07:00:00.000Z",
       "summary": "West Ham 3-0 Derby County: Hammers earn back-to-back wins &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Derby County: Takeover collapse took wind out of sails, says Stephen Pearce",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zN2JRYUFMMnQxWkUwb2hrWU9TYUp0THU3UTM4YWhSN0lUZEpyU0RRYVhqakpOdndJWVlsOXBaVFRhMkJHcWhKdXdiTmgtcWJKNnZpcWRSWHRiNy1UVHl5YklHa3ZDVTg?oc=5",
-      "source": "BBC",
-      "published": "2026-09-04T07:00:00.000Z",
-      "summary": "Derby County: Takeover collapse took wind out of sails, says Stephen Pearce &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "TRANSFER NEWS: Eames heads to Scotland on season-long loan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeU5fWTBrS2pqbVh2SzR3SlVXNHpnSmU2cUFhem1KcmIwdGtHUi1FdzdIbEtGOG8xX3laaUhxSmE5NDdxTzU1ODR5MUlwWDJuVUhHRGtSSHpTenNRVnRLek1FYzlaMDdrU2xpNDJqYkJjdjVYN0RhemllM1haNFVWeUxndFpOLXFiT21IUWpUVEpoVU13anpiaQ?oc=5",
-      "source": "Derby County",
-      "published": "2026-09-03T07:00:00.000Z",
-      "summary": "TRANSFER NEWS: Eames heads to Scotland on season-long loan &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Derby County signing's agent addresses deadline day transfer after Birmingham City drama | Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTVlic2J5RVpkOWdZemU4MURRLVBLcEZnSHR0dl8yM3N3NUxnMzVsdDFlLTh5WDNEamhFU1ZhN082MGduSC1lb001OFZLdEZ2NlRPM2V1Y2dMVzI3SjBaSDhxOGhOZEptMWdodktRdlJXQWxoYllFcUIzVjhtckwyRXBESDJ3MGZ5dFlpNmdvdXhQckR1bVVUdVY1Q1NLVWtLUXcwTmRsd3N1SDVmXzBF?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-09-03T07:00:00.000Z",
-      "summary": "Derby County signing's agent addresses deadline day transfer after Birmingham City drama | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     }
