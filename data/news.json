@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T00:54:32.868Z",
+  "updatedAt": "2026-12-24T07:08:30.220Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 8,
+      "mentions": 7,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -187,8 +187,17 @@
       "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
       "source": "Yahoo",
-      "published": "2026-12-15T08:00:00.000Z",
+      "published": "2026-12-15T12:28:34.000Z",
       "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "rumour"
+    },
+    {
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
+      "published": "2026-12-11T08:00:00.000Z",
+      "summary": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
       "image": "",
       "type": "rumour"
     },
@@ -202,15 +211,6 @@
       "type": "news"
     },
     {
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
-      "published": "2026-12-11T08:00:00.000Z",
-      "summary": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted'",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmIwcHl4b3Z6RHBwQWVZYnJzN1M5NV9iSlFfRXJZcm9DY0lrZjBVN3VDTzFMSXVZcmVMVDQ1eW10WVNmaTJKVjBaTzQtVmNSd054eVZjR0pLNnEzbmpXeXdMdEZsRXdua0ZIemc0ODBPZDJpRDFJbU5qM3NQU3hPbG5XNU9XeDM2NU00ZjFTSTZjUDBRUl9MbGUwQmN1Q0lpcHZhdkZHVnF3a09V?oc=5",
       "source": "Derbyshire Live",
@@ -218,15 +218,6 @@
       "summary": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
-    },
-    {
-      "title": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50bFlSZVdJNkxUVTN6SGoyNF9aZ2F0NG5TcWtDZXN4dzJJMU9oUzdsLXVHR2N4MF8weU1lSjdwZ3h3NDhYSVVRRHdSbWQzRDB5VW1iOTV2WWVwdnM2SW1RYXJKRGNlUUFh?oc=5",
-      "source": "BBC",
-      "published": "2026-12-10T08:00:00.000Z",
-      "summary": "Derby County: Turki Alalshikh makes visit amid effort to revive takeover &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
     },
     {
       "title": "Turki Alalshikh drops clearest hint yet amid Derby County takeover talks",
@@ -261,15 +252,6 @@
       "source": "Derbyshire Live",
       "published": "2026-12-08T08:00:00.000Z",
       "summary": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Derby County takeover notebook: Turki Alalshikh back in talks as January deadline set",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzR0TFRNY25JZlI4WDlIUm8yVmhCNTFPVTlpZkVkRWo2N0JkUkF3SGJOTTJlLTlORHRnNjRBZnJlY2d0RFBZX3RzUzZndENmV2padE1VVFB2UW9ZTmlHOHdEUGRTRXo0SUJaVklnNTRtck5Hc0E1TW1DZExMTnBoUmdYSkZ0TkJZWVhkNGlYNkdYRVFNZ0prdXRaZmVFQVJseF9yTHFyUElFVTVK0gGyAUFVX3lxTE9fdy1MU01BZGpKTHdIQzVJbVM2MG0xcUJLX3RGMW94QlpJSnZycDV3T2U5QmlucUNWcGhGRVRXald2b0VyNF8xSDRjNWFGR1piRk04SnhWbUNIRzQyQ015V3BPTGxhVVJCNmVEak93SjlGY2poVDBFMEVGUGJaYUV5UU9kMW9wUEFFVjFPRTd6LUhmOVZnVjBBRDJqVXpMLXdkbEJiOUNSVF9zT1JBckRHQUE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-07T08:00:00.000Z",
-      "summary": "Derby County takeover notebook: Turki Alalshikh back in talks as January deadline set &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "rumour"
     },
@@ -378,6 +360,15 @@
       "source": "Yahoo",
       "published": "2026-10-21T07:00:00.000Z",
       "summary": "Derby County dodged bullet by not signing West Brom man in the summer window: Opinion &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Jack Robinson makes blunt Derby County admission after transfer ends wait",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1V3MUFjdW9pc1hfNjBKaG4wcUlVZmpnV0ljOHhnUGVlRHZIbHVmUXV3ZmpvSlMwMkZ0UE0wYS1fVzVOM1J4V2FRUnF3cTRQcm1sZDhxQjZZUVAySEk4cXJPMm4zNTdwc21kNWZNUjNxQ29pZ2JvMVJJMXo2a3JELUg2U3A5eFFmUzc1S2ZlQkFrUzNURmw3OGhoQ0RObmkyclVuMkd2UlNMdGc?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-10-20T07:00:00.000Z",
+      "summary": "Jack Robinson makes blunt Derby County admission after transfer ends wait &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -576,6 +567,15 @@
       "source": "Derbyshire Live",
       "published": "2026-09-02T07:00:00.000Z",
       "summary": "POLL: Join the big debate on Derby County's transfer window &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "SIGNING: Fuseini makes Derby loan switch",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHFOU1I2c3c2OXRqWGwtRkRZbUZ0WHpnR2VkaERFM3FzZlpsVnBkVUJGTWNOUllvdVNXZS1UVDNUYXFpXy1KdE1PTTg2dloxbjM1bDd0MzB2T2xwMnpBWl9wZUhYNmtITk9JV21KQVBMYm9wcDg2dUNYRjFiY0pqSg?oc=5",
+      "source": "Derby County",
+      "published": "2026-09-01T07:00:00.000Z",
+      "summary": "SIGNING: Fuseini makes Derby loan switch &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     }
