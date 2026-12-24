@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T20:40:42.086Z",
+  "updatedAt": "2026-12-24T00:54:32.868Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 9,
+      "mentions": 8,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -39,6 +39,15 @@
     }
   ],
   "stories": [
+    {
+      "title": "Matt Clarke injury latest as John Eustace gives triple Derby County update",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjJ3dWZ0anZVSmFNbHVSX1ZuTzVGbDhHQUd6TTU1T3NfcU5MbTctRTlNRmNGVkl0SVhIcnhRRWJnNzR1Ynh3eFgzV0RxRnA4c3k4UnJjNnJ6dUF4N3FSUnVhV1paLTVRRDYtVGdvVGFNZnJ2Rlp6OWZUSFNMTmZ2a1BYV3NYNThJSjgxb3ZMUjVJNVZXSmNHRWZjWXo2Tk5LaWQw0gGoAUFVX3lxTFBJZ3A0VHBTY0duQlJiaWxUc0dnQ0FLY3Ytam9oQXVXWHNOZVdXOXk3NVUyc0tsbzJOeHU2U0VJMWw0ZEw2YWNCLU54ajlCcjZnY2hncDl5Z3RCNGdYY2VwOHZHdFJjTnc1ZGc2dUdYMGI2R3pQRy15dHZoUjVMVm11ZGZtMS1lZHBGLUNNMVlWMmc2T0ZGUG5LSjIxVURtOTlsWHhSLUl1VA?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-23T16:09:00.000Z",
+      "summary": "Matt Clarke injury latest as John Eustace gives triple Derby County update &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
     {
       "title": "Derby County relegation rivals release statement as Jason Knight facing nightmare scenario",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeE1qdmlhUjFPV2NhVHN3eFRVQ1FvUFp5aUM5bXpzek56N01MMkVPT3NIb0V4ZlpyQ0tZOVFWWXpIekUzU19HbTFjWDJqYm90YnhTNE5GbndueVdfQmpVZnVhZHhQNDlWZHFZOE9tYlNETUZNTWtpOGo5OWdsdjdXWVpnQTlTb09tNEMtTjF0TVUzNEo1V2FSS1lDaUxLTFN5MkxWMzZzNFZlLUowemfSAbMBQVVfeXFMTWlJd1lFT2hyTlB2R0M4UkpCVHI0dzg1SmZqMWtnZ3A1LWs1ZlBQYWZPYk5JMDFNRmE3cDVsbWVjYVI0YWVXRWJtNDF0WkpaUDFGVHE5d3ZsUjQ4RlZzeFFJT1VaYXNoN2JkMkg2WjlxTmhYLU9ZbkUtSFRraG1DM21jVHRPTXY2OGFscWJ0cWhEU2w5MGVqS09HQzEyRWxmaUVnNjJNck5PLU1hYmJ1d1ZsZDA?oc=5",
@@ -130,6 +139,15 @@
       "type": "rumour"
     },
     {
+      "title": "Derby County boss John Eustace issues Matt Clarke injury update",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQk91RXY4Y2x1U3M4TjZxaDVQQU1ya3ZacXAyVVdkNmdhUGZpUEhYb1FUcncwU1BITDJ5cXplWkJ4NU9zSVBpRmZKYkxrWWN0MXNvbVdEUGwyX1p6OGhsRnZvYVY3OW41VkFNdWlvSmhUbUFZVlk5MlVEckNWRXZpXzJ2VTBBM3czS1ZQMjdaU2tzaDZpTGhxejd6T083Z0RtZXlV0gGoAUFVX3lxTE9NMG0xTW9zSkp5SlVxc1dZTmpMLWs5WFJXT0w4SWhoSDRwUkc4cS1TRVJQRGNxa2VadnVMZWtnb3lIdmx3YzIzNG0xeG13RC1zcVRrWGRDMnhvOVhYRUlBX19nNERWUF9BRFlBTGlrTC10M1NJbGllc3NDaWlWTXc0VE5URkpBQjRJR3Ztb0JSZXZjQ2VFZUtfdVZOT0Y3YTA3SWVveGt0Rw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-19T18:48:00.000Z",
+      "summary": "Derby County boss John Eustace issues Matt Clarke injury update &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "John Eustace makes Derby County takeover 'honesty' request amid Turki Alalshikh bid",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVVkZ2s2cTlpbE5JX09MZzJnWkVvUGFOdHlFOF9xMURYSVZoaXhaMC0wNElYR0lvcWRJZjg4ZU9yb21ld0FVS25VS3M5QnRPOG5mUzdESWRIVk0teGxDeGpycXJYc18yTk1Mckl1MFAxYWpKSGl4VWlGN2FRdWdtMFhfR1RLWU53bXJoby1aUmFBSTFxZ2VZdGJXMFB0MXZWcEVhVdIBqgFBVV95cUxOSC00a01UVlgwYzNtNFNEeGZTcDFnT2lZZ0ItczU4cXRqbnlma2NsNmp0M0Z3V1NzX2FtTkh1Y2xyTk1FbUZrVmYtNXFpbXdQVDAwVFJycTE0M0RJRmhKV0ZTSUd4SGpvUGduSGtHLUhUeklVUjZBY3NEMDhqeEVDNEgxY016MmpEU1J4RG9nMGhUZTNLWWZ4TGJmZm5RNmZZQTYwMV9nLWxjUQ?oc=5",
       "source": "Derbyshire Live",
@@ -166,29 +184,11 @@
       "type": "news"
     },
     {
-      "title": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLTRQdTd1elY0LXh3QnF3S3ZSd05xN2Y5dDZTbTJOcXlxQTc3cHppb0g5dDNaOUVibkRFdy16TkhfM0RzWUtzMjRyWFJTMTF4LWZ4a3RpVi1scFc3RlFZNVNVUW9Pa0RocXIybHZXMGJyUUFoRDlRVklSRXhETDk4dG9CTDdMYU5sbThpSGdfbFBfYTl4YTZWXzRRNGU5RzEtd1dNY3c2NHrSAa4BQVVfeXFMTmVmNnJPX1lLQThZNVhfOUh3a1hwVHFIcnlfYjNGZTk4NUxXMTRDMDEtWlNDZkNRb3dfTTU0Zy0tVnZRbE10My1PZ0ZaN0EzM0NBMHZhVzhhSndtNFRKb3V3R1dKM1k0VHlVZXg0SHF5SXJHU2M3TWFqVEZfZmt3eTJpNWQ3aEJvcEY5MVptUUhfV2wzb0ZfTmNNNjZvWUlhbFhVbjhyN0pCNDBfLTBR?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-18T09:30:00.000Z",
-      "summary": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
       "source": "Yahoo",
       "published": "2026-12-15T08:00:00.000Z",
       "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
-      "image": "",
-      "type": "rumour"
-    },
-    {
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
-      "published": "2026-12-11T08:00:00.000Z",
-      "summary": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
       "image": "",
       "type": "rumour"
     },
@@ -200,6 +200,15 @@
       "summary": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
+    },
+    {
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
+      "published": "2026-12-11T08:00:00.000Z",
+      "summary": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
+      "image": "",
+      "type": "rumour"
     },
     {
       "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted'",
@@ -567,15 +576,6 @@
       "source": "Derbyshire Live",
       "published": "2026-09-02T07:00:00.000Z",
       "summary": "POLL: Join the big debate on Derby County's transfer window &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "SIGNING: Fuseini makes Derby loan switch",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHFOU1I2c3c2OXRqWGwtRkRZbUZ0WHpnR2VkaERFM3FzZlpsVnBkVUJGTWNOUllvdVNXZS1UVDNUYXFpXy1KdE1PTTg2dloxbjM1bDd0MzB2T2xwMnpBWl9wZUhYNmtITk9JV21KQVBMYm9wcDg2dUNYRjFiY0pqSg?oc=5",
-      "source": "Derby County",
-      "published": "2026-09-01T07:00:00.000Z",
-      "summary": "SIGNING: Fuseini makes Derby loan switch &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     }
