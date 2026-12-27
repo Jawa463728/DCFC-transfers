@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T21:04:31.760Z",
+  "updatedAt": "2026-12-27T00:39:49.932Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 6,
+      "mentions": 5,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -39,6 +39,15 @@
     }
   ],
   "stories": [
+    {
+      "title": "Derby County hit with 'big' injury blow as John Eustace gives update after Preston draw",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWVJWDl3c1Rad2NHOVRJaTBMS1VhY1hkOHJINlQ3TzlfbHNwOUNER0ZDcXpsdDF1QnBHdUdnUkJLeENXNml1Znl0QTZwazZXRVpubXd0YlVnQVhkNXZFM0pITW1SNDE3dkJZZUF6enQwdi1RUFZoQjh6ZndiUUUwbUZKOG5hVmVVS2t4bWM4VndGeE53bTJaZ2VJMzhMNGPSAaQBQVVfeXFMTlNoTkphQWRhTTJZSTRiZERkSmx5cGxFNXhBU3NqQmdqSk5fRGFDZmZra3BTRmZZdVI1MHZRcjYySlI5YlJMSkJNd2xkN1J6NnBHM1JMTk5HVF9SWk5NemF4Rm5pcnFob2tzTTdLdDJZZ2p5a0tlUFB0RWtIQ3NYVldJY3hSelJUbnI2MnhaS0s5VnlmLS0zZnNmNUtvOVJ6am1HLU4?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-26T18:22:00.000Z",
+      "summary": "Derby County hit with 'big' injury blow as John Eustace gives update after Preston draw &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
     {
       "title": "Preston North End rescue point vs Derby County but a better 2027 hinges on the January transfer window",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0gwMXY2OEV5ZXFFRTZZU3hURFZ4YTM2T2dBTVp0aXR4NV9DMVJST1Q3YUF0RjNCVnRoZThPRjE0REQ5NExReFJqaDVRbHVReWJBOXNtdXZRZDU3Rmttb0xJbkxrbzJsbXktNi0yYWxqMGo0aTQtZDZFYXBqNEtVdVpJc25yUHhjRFJ6X1kycnpjRk1KSW5CQVJ0UDg2ckNw?oc=5",
@@ -346,6 +355,15 @@
       "type": "news"
     },
     {
+      "title": "Derby County need to target winter swoop for 25-year-old after Blackburn Rovers summer interest: Opinion",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnZjSC1oSVctZUJfRVRzaXgzRVpxeDZjNzdlWjY4Rlp5bXVrZVhJT1NsZHh3cWVoenhXRXJ3NWNhdVk4MDJHN3pMV0pVLUlDZmgzcW56Yk5VMDgyQ2M1dkl3bmN6OVRYb29DcXNZbk5SMmpDYzExczdJZzVGNlNScUc2VDFVOFE?oc=5",
+      "source": "Yahoo",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "Derby County need to target winter swoop for 25-year-old after Blackburn Rovers summer interest: Opinion &nbsp;&nbsp; Yahoo",
+      "image": "",
+      "type": "rumour"
+    },
+    {
       "title": "SIGNING: Defender Duffy joins Derby ranks",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRm1na19VamQzMWdheTBfZ0hvYnYtV3ZFX2p0ZlFjMnRDWUNnWmQzR0pYMzRoRFFEVkhTTlFOTjIyLWRDanpYSXZpeDFnOHNkTFBSTXlsc0NDb3RtQW5jclhLOXNMS3ZDUExDeDhNQlZFaVgzVlp4dllMLU12Slh5Nl93?oc=5",
       "source": "Derby County",
@@ -414,6 +432,15 @@
       "source": "Derby County",
       "published": "2026-10-15T07:00:00.000Z",
       "summary": "ACADEMY NEWS: Rams confirm addition of outfield duo &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "John Eustace spells out free agent transfer ‘need’ as Derby County crisis grows with another defender blow",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVQ5ZnFuNU43RGRWTkFYSm5IZTVsbWpXdkV5VkpFYm9rZjUzbzBTblJ3UlhCZGdVMTB5MzFWSDFTUV9Ob01YdGI5T0hpdVBtemVFdEFEc0FWUlVSc3Q3c2E5Z29hZjF1TjM5QWNQa2hQUEVnaU42Z05tWWQ2b1lBUG9zc3g?oc=5",
+      "source": "Yahoo",
+      "published": "2026-10-15T07:00:00.000Z",
+      "summary": "John Eustace spells out free agent transfer ‘need’ as Derby County crisis grows with another defender blow &nbsp;&nbsp; Yahoo",
       "image": "",
       "type": "news"
     },
@@ -526,15 +553,6 @@
       "type": "news"
     },
     {
-      "title": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUtOLW0zN3ZvRWI1OHVGXzZtX0c4MHgwS2h6c3VGcTRPQU15YmNQdzFSOTNraWZsdXoxb0Y1MldkV2l3bnlXUVAwMGFDUTdFWXFxZVp1TTVkMTljY2h6MUl3VjQ5X0FVWHVNWkhmYUUxUThiRlkwVnJsYUFUcDJPUFdBOXNlSUhFbFd2ZnNzY2dlYlRISHNr?oc=5",
-      "source": "Yahoo",
-      "published": "2026-09-11T07:00:00.000Z",
-      "summary": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse &nbsp;&nbsp; Yahoo",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "TRANSFER NEWS: Goudmijn makes Swiss loan switch",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlU3MGhDQm5QTDRXUjBTQTUwczlWWHRYNGlwMFBjQ1Y3VFotZDNuSTZKbW5sTVJsOTFRV0NLQkNHZEp4UlNVN3FLUzNUNGVhWnZsTVhEU2pyR0pnS2ZwT2Q3TzhMdWZCQnRhUU9jcFV1OGZMcXhaOW9saGhXbDFXX08tRTcxMEZOa2c?oc=5",
       "source": "Derby County",
@@ -553,29 +571,11 @@
       "type": "news"
     },
     {
-      "title": "Derby County: Takeover collapse took wind out of sails, says Stephen Pearce",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zN2JRYUFMMnQxWkUwb2hrWU9TYUp0THU3UTM4YWhSN0lUZEpyU0RRYVhqakpOdndJWVlsOXBaVFRhMkJHcWhKdXdiTmgtcWJKNnZpcWRSWHRiNy1UVHl5YklHa3ZDVTg?oc=5",
-      "source": "BBC",
-      "published": "2026-09-04T07:00:00.000Z",
-      "summary": "Derby County: Takeover collapse took wind out of sails, says Stephen Pearce &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "Nicholas Bilokapic: Derby County sign goalkeeper on free transfer",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbVB6c2VNRTE1WUlnMjJqd1lHQ05zM0ZtX0hoQ252cTJEZGluUmIwMU9wWUdTdFFBbWZMOFVWWXRNUTZjU0xKd3BhUW9RcUNuY1c3WjZvZXYydE9fSE8zd0EzckxqNWs?oc=5",
       "source": "BBC",
       "published": "2026-09-04T07:00:00.000Z",
       "summary": "Nicholas Bilokapic: Derby County sign goalkeeper on free transfer &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "TRANSFER NEWS: Eames heads to Scotland on season-long loan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeU5fWTBrS2pqbVh2SzR3SlVXNHpnSmU2cUFhem1KcmIwdGtHUi1FdzdIbEtGOG8xX3laaUhxSmE5NDdxTzU1ODR5MUlwWDJuVUhHRGtSSHpTenNRVnRLek1FYzlaMDdrU2xpNDJqYkJjdjVYN0RhemllM1haNFVWeUxndFpOLXFiT21IUWpUVEpoVU13anpiaQ?oc=5",
-      "source": "Derby County",
-      "published": "2026-09-03T07:00:00.000Z",
-      "summary": "TRANSFER NEWS: Eames heads to Scotland on season-long loan &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     }
