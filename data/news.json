@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T03:21:23.734Z",
+  "updatedAt": "2026-12-29T11:26:45.222Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "mentions": 5,
+      "mentions": 4,
       "score": 92,
       "context": "Multiple recent reports"
     },
@@ -39,6 +39,15 @@
     }
   ],
   "stories": [
+    {
+      "title": "Derby County youngster makes loan move to Chasetown",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkhGVEY0dnBQcWtTNnBYWXkzQjNKTkZoY3RXdmFkNFhITFRmR29sZVZKN2Y2Ny1YeUZ3Y1hZcHJGS3VzRGRGSlJLTGZUOXZSUzNQakRsLUppNHlYMG5nYlNKMENYRlUtWS1HY1NqcWRfMHNTVmNqaWhmRmR6Z0VpMXprZk0zZ0U?oc=5",
+      "source": "Lichfield Live",
+      "published": "2026-12-29T07:00:00.000Z",
+      "summary": "Derby County youngster makes loan move to Chasetown &nbsp;&nbsp; Lichfield Live",
+      "image": "",
+      "type": "rumour"
+    },
     {
       "title": "Derby County injury boost as John Eustace gives updates on five players",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXzBpRmdFdldRTUtjaHRjVnNQZ0hoUVdzd3ZKUXpubzVHNU9HQ1ZSd251WDV0djc5MnpGaF9SWWdMcVg2dVNxc3RSUFRPMFBvZ2dqd2pDTTlWdU5lN3RXeGxRNHBNaU9XQU8zZ1pueC1VTXl3RURBd2RvN1RFNzVyMXRTMy1UTEljalViUXl1bV9iczZFbzc0MjRJODF3cjZObEhV0gGoAUFVX3lxTE13d3R4UnotX2xHM1lSRUZ4YTR6a3lsaGZseTFHS1JBSHdtR1N2a1ZCN3VTSHo3VzN2NFVsLVR4cVctUFdaeDJ4SjNZd3ZqSmc0ZDlBNkVleG5qMEJDVlh2QjRoaFlEdlgwVFhTWWxwNUZ2NEo5ZnJQZndxdHZ6YzNVWExHYjhibjFndko3NlFZaUNLaVFSOU5YOUZaQjN3OGQwa1B4WHJocA?oc=5",
@@ -85,29 +94,11 @@
       "type": "done"
     },
     {
-      "title": "Finance Guru reveals the only thing stopping Turki Al-Sheikh's Derby County takeover",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEdDTXY1Z3FYS01YYndQaTVHLXVTQXlrdGVHSGU1eFA3b0ZBR2VmcjIzVnBiRExoY3BhaXhLZWJmdDNwaUxPN1VENVh4a0tPNDI0MWhDMDdjNnJzVmp5bHBNajY0dmc5bEZOSnl0Xzl6VUtGMkVpcjg3dmNYRkpmd1lsOFNzRjgwR1k3Wjl5OWc5RHU0WXhxVzUzLUpKTkF4UG5Wb0VzZDJjd2tzMXgzZjgwRGFWalFJeFVpYm5wY2k5MHRDekN4N2EzT2d5TzJlODV3TnM3Yw?oc=5",
-      "source": "Football Insider",
-      "published": "2026-12-24T10:29:27.000Z",
-      "summary": "Finance Guru reveals the only thing stopping Turki Al-Sheikh's Derby County takeover &nbsp;&nbsp; Football Insider",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "John Eustace makes his Derby County transfer point and answers takeover question",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkFzN3kzVnJ6My1KYnFWQVVjdkQ2UVNiMTdUaDJ0VklFU0FHN29hMEVqMGs4RUd2VXVNXzNuY0luRnJlOG9TS3NFaFZzTmZVYlJFMkszSmpRU081ZS00SmlnTmM3Qld1YmFZNlh1c2hmeEhzdGtEeXdwSzZDTHNxUV9CWS1HMEtWRV9zZUpvNVo3aFc1WEtDMVFCcG1xVnZXcEo2OdIBqgFBVV95cUxQY3pMUVdxcTRGaW5OT01LVF9hbHVJRGJwS3JiT2NyZUpuQ0Y0NEFGdGxSODQyXzE3TTFhRXdqdFkwbVAyNmdmZXRYSV9kSE91aUtYTm5fSGRCWlp2T0RsQ0tQTHFfNFV5VXF4MFAxUks3S2JEZTFHVy1qekdLZENwSmdxZkhxaWZ5cnhsanNEbEd6NFVLby1aVG5rZ2NDaWZyRkZJRHhkSWxhQQ?oc=5",
       "source": "Derbyshire Live",
       "published": "2026-12-24T09:45:00.000Z",
       "summary": "John Eustace makes his Derby County transfer point and answers takeover question &nbsp;&nbsp; Derbyshire Live",
-      "image": "",
-      "type": "news"
-    },
-    {
-      "title": "Matt Clarke injury latest as John Eustace gives triple Derby County update",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjJ3dWZ0anZVSmFNbHVSX1ZuTzVGbDhHQUd6TTU1T3NfcU5MbTctRTlNRmNGVkl0SVhIcnhRRWJnNzR1Ynh3eFgzV0RxRnA4c3k4UnJjNnJ6dUF4N3FSUnVhV1paLTVRRDYtVGdvVGFNZnJ2Rlp6OWZUSFNMTmZ2a1BYV3NYNThJSjgxb3ZMUjVJNVZXSmNHRWZjWXo2Tk5LaWQw0gGoAUFVX3lxTFBJZ3A0VHBTY0duQlJiaWxUc0dnQ0FLY3Ytam9oQXVXWHNOZVdXOXk3NVUyc0tsbzJOeHU2U0VJMWw0ZEw2YWNCLU54ajlCcjZnY2hncDl5Z3RCNGdYY2VwOHZHdFJjTnc1ZGc2dUdYMGI2R3pQRy15dHZoUjVMVm11ZGZtMS1lZHBGLUNNMVlWMmc2T0ZGUG5LSjIxVURtOTlsWHhSLUl1VA?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-23T16:09:00.000Z",
-      "summary": "Matt Clarke injury latest as John Eustace gives triple Derby County update &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -157,15 +148,6 @@
       "type": "news"
     },
     {
-      "title": "Derby County Track Defender Amid Premier League Competition",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnNBLWpCellUS3o4cDh6VFRDUkZtdS1MemFSQTFVX2xuS2xPMzRLQzUwdzlRZzVvV1FKVC1tOVRnWENyOEk5cGZNcjEzUDg1VS1MclNCZllQTFBPMm1WMklDdlF1NG1mZ3Z3RFdMLWdwTE9ycWFKY3NsMzRGV2VwbFZXdWtFZThKeUpHQWhYSzJCVnRjcTZ1S2FR?oc=5",
-      "source": "The Stacey West",
-      "published": "2026-12-18T14:03:09.000Z",
-      "summary": "Derby County Track Defender Amid Premier League Competition &nbsp;&nbsp; The Stacey West",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "West Brom, Derby County interested in Oxford United defender as key January nears",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUpZNkJTUXkzcHFQZ0d3TnlJOUNOTUpzczB0bFpFRFJTZGJqN0pPbFZwRl9vX0VZNlZNQjdCUjFIcjlua18zby1nckItYUN2aDdScHNubElaQWp6S2M3NkpkTTVNSFFUa0FvRjR4REEwdnA3RjJkaHZXVnhnakdKbDVEOGp0aklm?oc=5",
       "source": "Yahoo",
@@ -173,6 +155,15 @@
       "summary": "West Brom, Derby County interested in Oxford United defender as key January nears &nbsp;&nbsp; Yahoo",
       "image": "",
       "type": "rumour"
+    },
+    {
+      "title": "Turki Alalshikh's Derby County takeover curveball as rival club take action",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUduZkFyYjBVdWhVN0dNSm14Q29kemJNOURYT2poZFRyRm5NNkVWUmhLelRPblNXT0l2TjJWT1gyWFVOTXZsdkJtTDZTVUxVa3V1WlAxMHJNaXdwNEQ0RmRjeUlmNzd4VW5ySFY2UlppbHA0Tzg2Wk95VTdUWTQyc1lQYllNMGNqbDZoZmJEODdiQkdGb0HSAZsBQVVfeXFMUDl1bW1QbVZxV01RWFFlQU9SdUZMT2xXSkxhV2hTUFFINWdKeGoxR280d2RtZW5ZY3ZVX1NPQ2M1VU9PTUhweEs1dHFzcU94YktZdjhJQW5hc0JsVm4zLWFaSXFBOTVhTVpLQTJsX3VyX2I5RDBnUkFCV2wxNlktUGxDU01hdW5vSUR2TFRHMEZfdDg1N3R1VDhDcFU?oc=5",
+      "source": "The Mirror",
+      "published": "2026-12-13T08:00:00.000Z",
+      "summary": "Turki Alalshikh's Derby County takeover curveball as rival club take action &nbsp;&nbsp; The Mirror",
+      "image": "",
+      "type": "news"
     },
     {
       "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game",
@@ -225,6 +216,15 @@
       "source": "Insider Media Ltd",
       "published": "2026-12-08T08:00:00.000Z",
       "summary": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "John Eustace responds as Derby County takeover talk raises the stakes amid Turki Alalshikh return",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEZlUTc4UUlUZ0N2WEF2N0k5dXdfWkVyZDJSMzBMZE0zNWNXQWRUajhmUHN1OFNEWTNIdTZCNld5RkRKVGNta21ZSXkwbGRZTW9hSGRZYWJHcElXOXJEcS1NQTlxNXBNeGZidGx6SEpjd0lzcjVRN1FHRVlzZlhaWHdsYXJPRmNQc0Zmcm9YWUxHU1Y5UnN3RFN1Y3hpYjI4ZlgwVW9odTVDSzZzSGMzOWJ3?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-06T08:00:00.000Z",
+      "summary": "John Eustace responds as Derby County takeover talk raises the stakes amid Turki Alalshikh return &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -328,20 +328,20 @@
       "type": "news"
     },
     {
-      "title": "ACADEMY: Banks makes Stafford loan switch",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
-      "source": "Derby County",
-      "published": "2026-11-06T08:00:00.000Z",
-      "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "ACADEMY: Halliwell heads to Worcester on loan",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVBZZHJ4QlFrcGJDY2R1Z0lfRTYzVDR4bFZUelYwOXpkTWtOSkEzN3kzNUgyZE1FM2VMalJMM28tUmVvZ3dvNm55bEdjTFhuNm9fUF9PVkc3aGtLWDBOV2M2c0gtcDJTbWN0QWpKcE93WmJESXU3TWJlY0d2ckU3RmQ5aG9xV2c?oc=5",
       "source": "Derby County",
       "published": "2026-11-06T08:00:00.000Z",
       "summary": "ACADEMY: Halliwell heads to Worcester on loan &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "ACADEMY: Banks makes Stafford loan switch",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
+      "source": "Derby County",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     },
@@ -353,15 +353,6 @@
       "summary": "Derby County need to target winter swoop for 25-year-old after Blackburn Rovers summer interest: Opinion &nbsp;&nbsp; Yahoo",
       "image": "",
       "type": "rumour"
-    },
-    {
-      "title": "SIGNING: Defender Duffy joins Derby ranks",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRm1na19VamQzMWdheTBfZ0hvYnYtV3ZFX2p0ZlFjMnRDWUNnWmQzR0pYMzRoRFFEVkhTTlFOTjIyLWRDanpYSXZpeDFnOHNkTFBSTXlsc0NDb3RtQW5jclhLOXNMS3ZDUExDeDhNQlZFaVgzVlp4dllMLU12Slh5Nl93?oc=5",
-      "source": "Derby County",
-      "published": "2026-10-29T07:00:00.000Z",
-      "summary": "SIGNING: Defender Duffy joins Derby ranks &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "done"
     },
     {
       "title": "Shane Duffy joins Derby County on a short-term deal",
@@ -414,6 +405,15 @@
       "source": "Derby County",
       "published": "2026-10-15T07:00:00.000Z",
       "summary": "ACADEMY NEWS: Rams confirm addition of outfield duo &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "John Eustace spells out free agent transfer ‘need’ as Derby County crisis grows with another defender blow",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVQ5ZnFuNU43RGRWTkFYSm5IZTVsbWpXdkV5VkpFYm9rZjUzbzBTblJ3UlhCZGdVMTB5MzFWSDFTUV9Ob01YdGI5T0hpdVBtemVFdEFEc0FWUlVSc3Q3c2E5Z29hZjF1TjM5QWNQa2hQUEVnaU42Z05tWWQ2b1lBUG9zc3g?oc=5",
+      "source": "Yahoo",
+      "published": "2026-10-15T07:00:00.000Z",
+      "summary": "John Eustace spells out free agent transfer ‘need’ as Derby County crisis grows with another defender blow &nbsp;&nbsp; Yahoo",
       "image": "",
       "type": "news"
     },
@@ -472,6 +472,15 @@
       "type": "news"
     },
     {
+      "title": "Derby County transfer intention made clear as boss says 'it ticks all the boxes'",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDRONUJGZE5WcUxwdk1TblgwY3ExV19zWHBvbXg3dzVPT0VfRVJoWEF6bkh0ak1QUUpjeFR0TXdhZzhYU1VHdEFVdkhWOTItcEhOX0M4VXkta08xRWVoYUwxbS1ZeUFtQkxIUEhFWlN5RU54TUdQMnFTTWstV3FVaXdZQkhUR0lrNjgyMFFmSGU4LVNhSzhOaVBEbDNWUGF0bTVQYXJaNA?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-10-06T07:00:00.000Z",
+      "summary": "Derby County transfer intention made clear as boss says 'it ticks all the boxes' &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "ACADEMY NEWS: Northwich Loan Move Agreed For Friars",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkoyVm41Rnk1U1VOOXpkb1JXS2JCZWFITGhybjBoT1VZdl9tNkNNTVBGVk5FaV9jV3R3akRfRDNlNzFvSG9lODJIRWxtblFiTVFXdTBhWGtVazFuWWc4Rk1sV05pWDgyRkphLTlJTXIyOUs1Ull6aUxiUnMtTVJLdEZ1elN0QmlYc0p3Y2JiQQ?oc=5",
       "source": "Derby County",
@@ -517,6 +526,15 @@
       "type": "news"
     },
     {
+      "title": "Eiran Cashin: Defender says Derby County still 'feels like home' after loan return",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00NzB5WFBoVDBUV19fbXBSVFU4dEdvb3pkeVlrQWROVThoQm4wNTJRelJEcXZVYkk4Vi1STW4zalptTnpyaTJnN2o3bXRmZzBSRmVFUFZQdjhrSEdFS1pnbzA4R1RtTUdB?oc=5",
+      "source": "BBC",
+      "published": "2026-09-18T07:00:00.000Z",
+      "summary": "Eiran Cashin: Defender says Derby County still 'feels like home' after loan return &nbsp;&nbsp; BBC",
+      "image": "",
+      "type": "news"
+    },
+    {
       "title": "Derby County’s future is increasingly blurry",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mUUE5WG5sbDFHTVZIMWdvUlF0WFYzdldTLUY1aERfZm13ZE5nTHFvOU91NThvblJYMTBnYnNId01wMWlCNEpoVnhlYm9zU2pNVEtYeDF6UUxkYWxIR19FZ2ZQbm1zUzQ2LVRKZmdaMzgzUjlzVk5OUg?oc=5",
       "source": "The i Paper",
@@ -535,15 +553,6 @@
       "type": "news"
     },
     {
-      "title": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUtOLW0zN3ZvRWI1OHVGXzZtX0c4MHgwS2h6c3VGcTRPQU15YmNQdzFSOTNraWZsdXoxb0Y1MldkV2l3bnlXUVAwMGFDUTdFWXFxZVp1TTVkMTljY2h6MUl3VjQ5X0FVWHVNWkhmYUUxUThiRlkwVnJsYUFUcDJPUFdBOXNlSUhFbFd2ZnNzY2dlYlRISHNr?oc=5",
-      "source": "Yahoo",
-      "published": "2026-09-11T07:00:00.000Z",
-      "summary": "Businessman confirms Leicester City takeover interest with Turki Alalshikh also lurking after Derby County collapse &nbsp;&nbsp; Yahoo",
-      "image": "",
-      "type": "rumour"
-    },
-    {
       "title": "TRANSFER NEWS: Goudmijn makes Swiss loan switch",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlU3MGhDQm5QTDRXUjBTQTUwczlWWHRYNGlwMFBjQ1Y3VFotZDNuSTZKbW5sTVJsOTFRV0NLQkNHZEp4UlNVN3FLUzNUNGVhWnZsTVhEU2pyR0pnS2ZwT2Q3TzhMdWZCQnRhUU9jcFV1OGZMcXhaOW9saGhXbDFXX08tRTcxMEZOa2c?oc=5",
       "source": "Derby County",
@@ -560,15 +569,6 @@
       "summary": "Derby County midfielder Kenzo Goudmijn joins Grasshoppers on loan &nbsp;&nbsp; BBC",
       "image": "",
       "type": "done"
-    },
-    {
-      "title": "West Ham 3-0 Derby County: Hammers earn back-to-back wins",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aMldUZ0xIZVJnaVRlYjlOaXJ0cGVqcEtQc1pCcXBVZkp6c3JlckxkbC12R0xWVmhRcG5LYzhfZDVqVG84WGlreng3V0hUUEJLQ2x6QTg3Y2p1bjZhaEdLMzVqN1g5dw?oc=5",
-      "source": "BBC",
-      "published": "2026-09-05T07:00:00.000Z",
-      "summary": "West Ham 3-0 Derby County: Hammers earn back-to-back wins &nbsp;&nbsp; BBC",
-      "image": "",
-      "type": "news"
     },
     {
       "title": "TRANSFER NEWS: Eames heads to Scotland on season-long loan",
