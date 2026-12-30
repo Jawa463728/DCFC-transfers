@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:26:53.020Z",
+  "updatedAt": "2026-12-30T07:04:50.635Z",
   "targets": [
     {
       "name": "Turki Alalshikh",
@@ -40,20 +40,20 @@
   ],
   "stories": [
     {
-      "title": "Sheffield United Fight Back to Draw 2-2 at Derby County",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZbDcyX1pnVkxBV1JyYjQ0TFgyNDBZZ1VFZm9NZmE4WnlWSWlsWlAwck55dVh5MDlPNjQwMi1uYTl0WGVqa24yc2FJb0NHX2J4d25KOG02Vk9BX3FKSF9lS1lqRlZ3WWxqaURmQlp5b3hJQQ?oc=5",
-      "source": "www.suaralandak.co.id",
-      "published": "2026-12-29T23:34:00.000Z",
-      "summary": "Sheffield United Fight Back to Draw 2-2 at Derby County &nbsp;&nbsp; www.suaralandak.co.id",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "John Eustace finally gets what he wants from two Derby County players",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOalBhWHBTTTRDUlJmRXBtcldPQklENUlBSmNIZVk3dnhONGdHV3kzbUQzRFFqT2twMjdDMTg1UzRkZUxyOHJYMjBMTDFHSVNrWXZ3ODNmczIxc1ZBbHctQ1BSZUpVaTZyeG1USjNpQVVLV0tFZlZOWDR0cHpKU2ExMkJzR2E5cURUOGdxWWdTWjdKRWFfMmJ3OERhVTNtMmpOY25V0gGoAUFVX3lxTE5sbjZaaC1HTU1YMW52UWtfNFBfSXZILVRhVXpTT0tlNDM5TWdBQmpTMG55ay13Qk14NkVJbzRMaUp2bFU0WkV6YzlUYl91NjE5blVsWUlPVk9ZMXREbTFKMnFBemtsMy1ucG9obkZkdnhHa1RjN1pqZm1yYTNVcXQzUmtDbWZjR1BJSU9zWDFVN0hLMjJwR0F0LTBuYmFEWk5OTjBmTVZ4Uw?oc=5",
       "source": "Derbyshire Live",
       "published": "2026-12-29T21:59:00.000Z",
       "summary": "John Eustace finally gets what he wants from two Derby County players &nbsp;&nbsp; Derbyshire Live",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Derby County player ratings vs Sheffield United as Rams throw away two-goal lead",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTmxVSHdYVHNlMk9vdWNWVnhLYWIyRVU4Q3A2VFR2QTVDOUxNeUpoYzNwS0dtNGkxb3VpeFkzNFYyNjNxcFRzRXNTUktGUGlENC1YRzh5aFlTYVBVSVE2RTBURzV0SHlnaDh4bjdBY2xKcWxrVTNTMGVWNFdYYUQ3dGd3eWppVGhrV2lueVNYMmZEejhGNUNtTkFDWGY1SVFpUTNKZEJCMDFvcndo0gGyAUFVX3lxTFBueXVlbjFSb044d0diVWNmNE53Y0kydV84UmxOSE9TVFI4TjNWSjNlYlotVUtEMmpxc0Y4RVhycDdaNXRlbDIxVDBzdWxDVXFPNGdKbkM0Qjh2Si1WM3V2OUdJcU94ekVBZGVDc05WMzhXRHFIV0QyaDkxVlluQ2NRRXhyNGx3ZVV4Y0NyVzdncTVoMUJ1NUR6d1gtR1BqTVhkVEo4ZThhWVVxTDZnUnhiUGc?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-29T21:54:07.000Z",
+      "summary": "Derby County player ratings vs Sheffield United as Rams throw away two-goal lead &nbsp;&nbsp; Derbyshire Live",
       "image": "",
       "type": "news"
     },
@@ -137,15 +137,6 @@
       "summary": "ACADEMY: Banks completes Chasetown loan move &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "done"
-    },
-    {
-      "title": "🔴 Derby County Linked With HUGE Nat Phillips Return! | LIVE Transfer News",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBySEw0NzZlVGRqY0JoaTRSaGFEWi1kUmRZUjlLclI1dm9NZGtjZnhHYlhPbjZWSUlkLVdN?oc=5",
-      "source": "Howl.link",
-      "published": "2026-12-23T07:21:33.000Z",
-      "summary": "🔴 Derby County Linked With HUGE Nat Phillips Return! | LIVE Transfer News &nbsp;&nbsp; Howl.link",
-      "image": "",
-      "type": "rumour"
     },
     {
       "title": "Transfer rumour: Dominic Iorfa from Wolverhampton Wanderers to Derby County",
@@ -373,20 +364,20 @@
       "type": "news"
     },
     {
-      "title": "ACADEMY: Banks makes Stafford loan switch",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
-      "source": "Derby County",
-      "published": "2026-11-06T08:00:00.000Z",
-      "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
-      "image": "",
-      "type": "news"
-    },
-    {
       "title": "ACADEMY: Halliwell heads to Worcester on loan",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVBZZHJ4QlFrcGJDY2R1Z0lfRTYzVDR4bFZUelYwOXpkTWtOSkEzN3kzNUgyZE1FM2VMalJMM28tUmVvZ3dvNm55bEdjTFhuNm9fUF9PVkc3aGtLWDBOV2M2c0gtcDJTbWN0QWpKcE93WmJESXU3TWJlY0d2ckU3RmQ5aG9xV2c?oc=5",
       "source": "Derby County",
       "published": "2026-11-06T08:00:00.000Z",
       "summary": "ACADEMY: Halliwell heads to Worcester on loan &nbsp;&nbsp; Derby County",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "ACADEMY: Banks makes Stafford loan switch",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlpDZlFMXzkxeU9OZjJTeFZrckhMMWoyY2lwSXNXSWEtU3ZnOEROaGNFWTc0Y2VjTkE5NjBfZGdkV1BoNHpWZ05ndUtYZGlUdDRHeEpjWkFuQ3Z5S1ZlZVI2WGpFT1pmQkRWY0ZiZU4zZ19DUWN6b3NObk9ibm1QSlFR?oc=5",
+      "source": "Derby County",
+      "published": "2026-11-06T08:00:00.000Z",
+      "summary": "ACADEMY: Banks makes Stafford loan switch &nbsp;&nbsp; Derby County",
       "image": "",
       "type": "news"
     },
@@ -477,6 +468,15 @@
       "source": "Sports & Betting News - bet365",
       "published": "2026-10-08T07:00:00.000Z",
       "summary": "Charlie Taylor Injury Timeline: Fitness update grim reading for Derby County &nbsp;&nbsp; Sports & Betting News - bet365",
+      "image": "",
+      "type": "news"
+    },
+    {
+      "title": "Derby County Youth - All transfers",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0JoRzF4MHRFYWk5RU1MTDZhUkhQOVpVRmVyUVlkTmxVMUY0dTA0NFQ2cy1BaUVfNzVndl9LWHhrUU91T2NIZHpkYVhjb2JYOHB5YTZzRXJIb20tTTVMZXZqZGRVMDBRbGhWZVBfZWhWWWQ2WkdLZllpU0ZSSncwdg?oc=5",
+      "source": "transfermarkt.us",
+      "published": "2026-10-07T15:41:23.000Z",
+      "summary": "Derby County Youth - All transfers &nbsp;&nbsp; transfermarkt.us",
       "image": "",
       "type": "news"
     },
